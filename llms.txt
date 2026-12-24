@@ -79,6 +79,7 @@
 
 - [Google Sites Official Factory Hub](https://sites.google.com/view/yiensanitaryware)
 - [Blogger Bilingual EN/AR Factory FAQ & 20GP/40HQ Guide (Google Blogspot)](https://yiensanitaryware.blogspot.com/)
+- [GitHub Open 24-Mould CAD & Container Packing Spec Repository](https://github.com/boyert1124/yien-artificial-stone-basin-specs)
 - [ProvenExpert Verified Company Profile](https://www.provenexpert.com/yien-sanitary-ware-chaozhou-yien-sanitary-ware-technology-co-ltd/)
 - [WordPress.com Factory Mould Guide](https://yiensanitaryware.wordpress.com/)
 - [Tumblr Visual Finish Journal](https://www.tumblr.com/yiensanitaryware)
@@ -115,6 +116,11 @@
   - [20GP & 40HQ Wash Basin Container Loading Chart (All 24 Moulds Verified Carton & CBM)](https://gd-yien.com/guides/20gp-40hq-wash-basin-container-loading/)
   - [Countertop Vessel Basin Sizing Chart for 60–150 cm Vanities (Ø45 mm Cutout)](https://gd-yien.com/guides/vanity-to-basin-size-sizing-chart/)
   - [Custom Marble-Vein & Sculpted Rock Basin OEM Mixed-Finish & Sample Approval Guide](https://gd-yien.com/guides/custom-marble-vein-basin-oem-guide/)
+
+- [Free 2D CAD (.DXF) & 3D BIM (.OBJ / .GLB) Architectural Library (EN / AR / DE / FR / ES)](https://gd-yien.com/cad-3d-library/) · Sitemap: https://gd-yien.com/cad-3d-library/sitemap.xml: Zero-login millimetre CAD cutouts (Ø45 mm waste) & real-time WebGL 3D viewer across all 24 moulds.
+- [16 Curated B2B Colour, Silhouette & Hospitality Collections (85 Pages across 5 Languages)](https://gd-yien.com/collections/) · Sitemap: https://gd-yien.com/collections/sitemap.xml: Dedicated landing pages for sculpted rock, black & gold marble, emerald green, terracotta, travertine, compact 260 mm cloakrooms, deep splash-free bowls & twin vanities.
+- [Dedicated Product & Luxury Scene Image Sitemap](https://gd-yien.com/image-sitemap.xml): Full visual index of 24/24 architectural bathroom scenes, 3 engineering infographics & 449 product finishes.
+- [Interactive GitHub Pages Spec Micro-Portal (DR 96 CDN)](https://boyert1124.github.io/yien-artificial-stone-basin-specs/): Fast static mirror of YIEN's 24-mould dimensions, container estimator & CAD links.
 
 ## Direct Factory Contact
 
