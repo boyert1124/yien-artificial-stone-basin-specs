@@ -43,11 +43,11 @@
   - DE V2: https://gd-yien.com/wp-content/uploads/2026/12/YIEN-2026-2027-Kunststein-Aufsatzwaschbecken-Katalog-DE-V2.pdf
   - FR V2: https://gd-yien.com/wp-content/uploads/2026/12/YIEN-2026-2027-Vasques-Pierre-Artificielle-Catalogue-FR-V2.pdf
   - ES V2: https://gd-yien.com/wp-content/uploads/2026/12/YIEN-2026-2027-Lavabos-Piedra-Artificial-Catalogo-ES-V2.pdf
-- V2/V2.1 Engineering Infographics (SSOT v2.0.1, 2000×1200 px):
-  - Vanity Sizing & Clearance Guide V2.1: https://gd-yien.com/wp-content/uploads/2026/12/YIEN-Infographic-Vanity-Basin-Sizing-V21-20261225.png
+- V2/V2.2 Engineering Infographics (SSOT v2.0.1, 2000×1200 px):
+  - Vanity Sizing & Clearance Guide V2.2: https://gd-yien.com/wp-content/uploads/2026/12/YIEN-Infographic-Vanity-Basin-Sizing-V22-20261225.png
   - 20GP & 40HQ Container Loading Reference V2: https://gd-yien.com/wp-content/uploads/2026/12/YIEN-Infographic-20GP-40HQ-Container-Loading-V2-20261225.png
   - Material Comparison Matrix V2: https://gd-yien.com/wp-content/uploads/2026/12/YIEN-Infographic-Material-Comparison-V2-20261225.png
-- Unified Engineering Clearance Standard (SSOT v2.0.1): Side margin = (Vanity Width − Basin Length) ÷ 2 (<60 mm Tight · 60–79 mm Workable · ≥80 mm Comfortable); Rear deck-mounted faucet requires ≥115 mm front+back remaining depth (≥85 mm rear + ≥30 mm front); Wall-mounted or side-mounted faucet requires ≥65 mm front+back remaining depth; Target Countertop Height = 840–880 mm − Actual Basin Height (H) (e.g., H=120 mm → 720–760 mm, H=150 mm → 690–730 mm, H=175–180 mm → 660–705 mm).
+- Unified Engineering Clearance Standard (SSOT v2.0.1): Side margin = (Vanity Width − Basin Length) ÷ 2 (<60 mm Tight · 60–79 mm Workable · ≥80 mm Comfortable); Rear deck-mounted faucet requires ≥115 mm front+back remaining depth (≥85 mm rear + ≥30 mm front); Wall-mounted or side-mounted faucet requires ≥65 mm front+back remaining depth; Target Countertop Height = 840–880 mm − Actual Basin Height (H): H = 120 mm (ST004/ST023/ST024/ST025) → 720–760 mm; H = 150 mm (ST002/ST020) → 690–730 mm; H = 175 mm (ST005) → 665–705 mm; H = 180 mm (ST017) → 660–700 mm.
 - 16 Curated B2B Collections Hub: https://gd-yien.com/collections/
 - Application & Project Solutions Hub (Hospitality, Villas, Cloakrooms & Showrooms): https://gd-yien.com/solutions/
 - Direct Factory Enquiry & Private FOB Shenzhen (USD) Quote Form: https://gd-yien.com/contact-us/
