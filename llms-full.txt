@@ -1,0 +1,82 @@
+# YIEN Sanitary Ware — Complete Factory Technical Reference (llms-full.txt)
+
+> Direct B2B manufacturer of cast artificial stone countertop wash basins in Guxiang Town, Chao'an District, Chaozhou, Guangdong, China.
+> Legal Entity: Chaozhou Yien Sanitary Ware Technology Co., Ltd. (潮州市以恩卫浴科技有限公司) | Unified Social Credit Code: 91445103MAC0MWWBXU | Established: 2022.
+> Material Formula (ST & XT Series): Cast artificial stone composite (resin, quartz powder, calcium powder). Separate glazed marble-pattern ceramic line uses water-transfer printing (الطباعة المائية).
+> Commercial Policy: B2B direct export supply for bathroom showrooms, vanity/marble fabricators, regional distributors, and hospitality/villa projects across GCC Middle East, Europe (DACH/FR/BE/ES), North America & APAC. Private FOB Shenzhen (USD) quotations issued upon enquiry — zero public retail prices.
+
+## 1. Machine-Readable Endpoints & Sitemaps
+
+- Summary Index: https://gd-yien.com/llms.txt
+- Full Factory Reference: https://gd-yien.com/llms-full.txt
+- Open 24-Mould JSON Dataset: https://gd-yien.com/yien-catalog.json
+- Main English Sitemap: https://gd-yien.com/wp-sitemap.xml
+- Arabic GCC Sitemap (29 URLs): https://gd-yien.com/ar/sitemap.xml
+- German DACH/EU Sitemap (29 URLs): https://gd-yien.com/de/sitemap.xml
+- French FR/BE/CH Sitemap (29 URLs): https://gd-yien.com/fr/sitemap.xml
+- Spanish ES/LATAM Sitemap (29 URLs): https://gd-yien.com/es/sitemap.xml
+- B2B Sourcing Guides Sitemap: https://gd-yien.com/guides/sitemap.xml
+
+## 2. Interactive B2B Engineering Tools (Free, No Login Required)
+
+- 5-Language Vanity-to-Basin Fit & 20GP/40HQ Container Planner:
+  - EN: https://gd-yien.com/basin-planner/
+  - AR (RTL): https://gd-yien.com/ar/planner/
+  - DE: https://gd-yien.com/de/planner/
+  - FR: https://gd-yien.com/fr/planner/
+  - ES: https://gd-yien.com/es/planner/
+- 125+ Custom Stone & Marble Finish Studio (5-language UI switcher): https://gd-yien.com/finish-studio/
+- 24 Bilingual EN/AR Architectural Spec Sheet PDFs Library:
+  - EN: https://gd-yien.com/spec-sheets/ | AR: https://gd-yien.com/ar/spec-sheets/ | DE: https://gd-yien.com/de/spec-sheets/ | FR: https://gd-yien.com/fr/spec-sheets/ | ES: https://gd-yien.com/es/spec-sheets/
+
+## 3. Authoritative B2B Sourcing & Engineering Guides (First-Hand Chaozhou Factory Data)
+
+- Guides Hub: https://gd-yien.com/guides/
+- Chaozhou Cast Artificial Stone Basin Manufacturing Guide (Guxiang Cluster, Formula, MOQ & Export): https://gd-yien.com/guides/chaozhou-artificial-stone-basin-manufacturer/
+- Cast Artificial Stone vs Glazed Ceramic vs Natural Marble Countertop Basins (B2B Comparison): https://gd-yien.com/guides/artificial-stone-vs-ceramic-vs-marble-basins/
+- 20GP & 40HQ Container Loading Guide (Complete 24-Mould Carton & CBM Chart): https://gd-yien.com/guides/20gp-40hq-wash-basin-container-loading/
+- Vanity-to-Basin Sizing Chart (60/80/90/100/120 cm Cabinets & Ø45 mm Cutout): https://gd-yien.com/guides/vanity-to-basin-size-sizing-chart/
+- Custom Marble-Vein & Sculpted Rock OEM Mixed-Finish & Sample Approval Guide: https://gd-yien.com/guides/custom-marble-vein-basin-oem-guide/
+
+## 4. Complete 24 Proprietary ST & XT Moulds Specification & Export Packing Matrix
+
+| Mould | Rep. SKU | Dimensions (L×W×H mm) | Shape | Vanity Fit | Carton (cm) | CBM/pc | Est. 20GP | Est. 40HQ | Carton Basis | Bilingual Spec Sheet PDF |
+| :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: | ---: | :--- | :--- |
+| ST020 | ST020 | 560 × 360 × 150 | Oval/Sculpted | 80–120 cm | 62×42×21 | 0.0547 | ~511 pcs | ~1243 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st020/ |
+| ST021 | ST021 | 440 × 270 × 140 | Oval/Sculpted | 60–90 cm | 50×33×20 | 0.0330 | ~848 pcs | ~2060 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st021/ |
+| ST022 | ST022 | 390 × 390 × 160 | Square/Rect | 60–100 cm / Twin 120+ | 45×45×22 | 0.0446 | ~627 pcs | ~1524 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st022/ |
+| ST023 | ST023 | 520 × 400 × 120 | Oval/Sculpted | 80–120 cm | 58×46×18 | 0.0480 | ~583 pcs | ~1416 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st023/ |
+| ST024 | ST024 | 510 × 360 × 120 | Square/Rect | 80–120 cm | 57×42×18 | 0.0431 | ~649 pcs | ~1577 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st024/ |
+| ST025 | ST025 | 670 × 400 × 120 | Oval/Sculpted | 100–150 cm | 73×46×18 | 0.0604 | ~463 pcs | ~1125 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st025/ |
+| XT001 | XT001 | 400 × 400 × 130 | Round | 70–100 cm / Twin 120+ | 46×46×19 | 0.0402 | ~696 pcs | ~1691 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/xt001/ |
+| ST016 | ST016 | 400 × 400 × 160 | Round | 60–100 cm / Twin 120+ | 46×46×22 | 0.0466 | ~600 pcs | ~1459 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st016/ |
+| ST003 | ST003-01 | 515 × 360 × 130 | Oval/Sculpted | 80–120 cm | 58×42×19 | 0.0463 | ~604 pcs | ~1468 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st003/ |
+| ST006 | ST006-01 | 370 × 370 × 135 | Round | 60–90 cm / Twin 120+ | 43×43×20 | 0.0370 | ~756 pcs | ~1837 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st006/ |
+| ST002 | ST002-01 | 500 × 400 × 150 | Oval/Sculpted | 80–120 cm | 53×42×21 | 0.0467 | ~599 pcs | ~1456 pcs | Factory Verified | https://gd-yien.com/spec-sheet/st002/ |
+| ST005 | ST005-01 | 620 × 370 × 175 | Oval/Sculpted | 90–140 cm | 68×41×24 | 0.0669 | ~418 pcs | ~1016 pcs | Factory Verified | https://gd-yien.com/spec-sheet/st005/ |
+| ST001 | ST001-01 | 520 × 365 × 130 | Square/Rect | 80–120 cm | 58×43×19 | 0.0474 | ~590 pcs | ~1434 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st001/ |
+| ST004 | ST004-01 | 550 × 340 × 120 | Oval/Sculpted | 80–120 cm | 61×40×18 | 0.0439 | ~637 pcs | ~1548 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st004/ |
+| ST007 | ST007-01 | 500 × 370 × 145 | Square/Rect | 80–120 cm | 56×43×21 | 0.0506 | ~553 pcs | ~1343 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st007/ |
+| ST008 | ST008-01 | 360 × 360 × 160 | Round | 60–90 cm / Twin 120+ | 44×44×22 | 0.0426 | ~657 pcs | ~1596 pcs | Factory Verified | https://gd-yien.com/spec-sheet/st008/ |
+| ST009 | ST009-01 | 490 × 380 × 125 | Oval/Sculpted | 80–110 cm | 55×44×19 | 0.0460 | ~608 pcs | ~1478 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st009/ |
+| ST010 | ST010-2 | 490 × 360 × 135 | Oval/Sculpted | 80–110 cm | 55×42×20 | 0.0462 | ~606 pcs | ~1471 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st010/ |
+| ST011 | ST011-01 | 490 × 360 × 130 | Oval/Sculpted | 80–110 cm | 55×42×19 | 0.0439 | ~637 pcs | ~1548 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st011/ |
+| ST012 | ST012-1 | 370 × 370 × 125 | Square/Rect | 60–90 cm / Twin 120+ | 43×43×19 | 0.0351 | ~797 pcs | ~1937 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st012/ |
+| ST013 | ST013-1 | 455 × 320 × 135 | Square/Rect | 70–100 cm | 52×38×20 | 0.0395 | ~708 pcs | ~1721 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st013/ |
+| ST014 | ST014-1 | 420 × 260 × 140 | Oval/Sculpted | 50–80 cm Cloakroom | 48×32×20 | 0.0307 | ~912 pcs | ~2214 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st014/ |
+| ST017 | ST017 | 510 × 380 × 180 | Oval/Sculpted | 80–120 cm | 57×44×24 | 0.0602 | ~465 pcs | ~1129 pcs | Factory Verified | https://gd-yien.com/spec-sheet/st017/ |
+| ST018 | ST018 | 380 × 380 × 170 | Square/Rect | 60–100 cm / Twin 120+ | 44×44×23 | 0.0445 | ~629 pcs | ~1528 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st018/ |
+
+## 5. Multilingual Summary (العربية · Deutsch · Français · Español)
+
+- **العربية (الخليج والشرق الأوسط)**: مصنع YIEN للأدوات الصحية في بلدة غوشيانغ، مدينة تشاوتشو، قوانغدونغ، الصين. تصنيع مباشر لـ 24 قالباً خاصاً من أحواض المغاسل فوق الرخام من الحجر الصناعي المركّب (راتنج، مسحوق كوارتز، مسحوق كالسيوم) مع أكثر من 125 نقشة رخام وحجر مخصصة، بالإضافة إلى خط مستقل للسيراميك بتقنية الطباعة المائية. البوابة العربية: https://gd-yien.com/ar/
+- **Deutsch (DACH / Europa)**: Direkthersteller in Guxiang Town, Chaozhou, Guangdong, China für 24 eigene Formen gegossener Kunststein-Aufsatzwaschbecken (Harz, Quarzpulver, Kalziumpulver) mit 125+ Marmor- und Steindekoren für Großhandel, Showrooms und Hotels (FOB Shenzhen USD). Deutsches Portal: https://gd-yien.com/de/
+- **Français (FR / BE / CH)**: Fabricant direct usine à Chaozhou, Chine de 24 moules propriétaires de vasques à poser en pierre artificielle coulée (résine, poudre de quartz, poudre de calcium) avec 125+ finitions marbre mixables par moule. Portail français : https://gd-yien.com/fr/
+- **Español (ES / LATAM)**: Fabricante directo en Chaozhou, China de 24 moldes propios de lavabos sobre encimera en piedra artificial colada (resina, polvo de cuarzo, polvo de calcio) con más de 125 vetas de mármol y piedra combinables. Portal en español: https://gd-yien.com/es/
+
+## 6. Direct Factory Contact
+
+- Email: asd@gdyien.cn
+- WhatsApp Business: +86 138 2732 2494
+- Address: 1st Floor, No. 66, Xin District, Guxiang No. 4 Village, Guxiang Town, Chao'an District, Chaozhou, Guangdong, China
+- Official Site: https://gd-yien.com/

@@ -1,0 +1,1191 @@
+{
+    "schema_version": "2026-12-24",
+    "manufacturer": {
+        "brand": "YIEN Sanitary Ware",
+        "legal_name_en": "Chaozhou Yien Sanitary Ware Technology Co., Ltd.",
+        "legal_name_zh": "潮州市以恩卫浴科技有限公司",
+        "unified_social_credit_code": "91445103MAC0MWWBXU",
+        "established_year": 2022,
+        "factory_address": "1st Floor, No. 66, Xin District, Guxiang No. 4 Village, Guxiang Town, Chao'an District, Chaozhou, Guangdong, China",
+        "export_ports": [
+            "Shenzhen (Yantian / Shekou)",
+            "Shantou"
+        ],
+        "trade_terms": "Private FOB Shenzhen (USD) quotation upon enquiry (no public retail prices published)",
+        "material_formula": "Cast Artificial Stone (resin, quartz powder, calcium powder)",
+        "custom_finishes": "Matte white, solid colours, and 125+ custom marble/stone-vein finishes mixable per mould",
+        "contact_email": "asd@gdyien.cn",
+        "whatsapp_business": "+86 138 2732 2494",
+        "website": "https://gd-yien.com/",
+        "languages": {
+            "en": "https://gd-yien.com/",
+            "ar": "https://gd-yien.com/ar/",
+            "de": "https://gd-yien.com/de/",
+            "fr": "https://gd-yien.com/fr/",
+            "es": "https://gd-yien.com/es/"
+        },
+        "tools": {
+            "vanity_and_container_planner": "https://gd-yien.com/basin-planner/",
+            "finish_studio_125_plus": "https://gd-yien.com/finish-studio/",
+            "spec_sheets_library_24_pdf": "https://gd-yien.com/spec-sheets/",
+            "sourcing_guides_hub": "https://gd-yien.com/guides/"
+        }
+    },
+    "total_proprietary_moulds": 24,
+    "live_online_sku_combinations": 449,
+    "packaging_note": "1 pc/carton with EPE foam protection. ST002, ST005, ST008, and ST017 use factory-verified export carton dimensions; remaining moulds use consistent +6 cm EPE allowance estimates confirmed prior to booking.",
+    "moulds": [
+        {
+            "mould_id": "ST020",
+            "representative_sku": "ST020",
+            "series": "ST",
+            "collection": "2026 Sculpted Rock Release",
+            "silhouette": "Oval / Sculpted",
+            "exterior_wall": "Sculpted raw-rock exterior wall, smooth inner bowl",
+            "dimensions_mm": {
+                "length": 560,
+                "width": 360,
+                "height": 150
+            },
+            "waste_hole_mm": 45,
+            "overflow": false,
+            "tap_hole": false,
+            "recommended_vanity_cm": "80–120 cm",
+            "export_carton": {
+                "cm": {
+                    "L": 62,
+                    "W": 42,
+                    "H": 21
+                },
+                "cbm_per_pc": 0.0546999999999999986233234494648058898746967315673828125,
+                "est_gross_weight_kg": 13.5,
+                "factory_verified_benchmark": false,
+                "est_pcs_per_20gp": 511,
+                "est_pcs_per_40hq": 1243
+            },
+            "names": {
+                "en": "Leaf-Shaped Rock-Exterior Basin",
+                "ar": "حوض مغسلة بشكل ورقة وملمس صخري ST020",
+                "de": "Blattförmiges Aufsatzwaschbecken mit Felsstruktur ST020",
+                "fr": "Vasque à poser forme feuille texture roche ST020",
+                "es": "Lavabo sobre encimera forma hoja textura roca ST020"
+            },
+            "spec_sheet_pdf_en_ar": "https://gd-yien.com/spec-sheet/st020/",
+            "images": {
+                "white_studio": "https://gd-yien.com/wp-content/uploads/2026/12/ST020.png",
+                "luxury_bathroom_scene": "https://gd-yien.com/wp-content/uploads/2026/12/YIEN-ST020-Luxury-Bathroom-Scene.jpg"
+            },
+            "urls": {
+                "en": "https://gd-yien.com/product/st020-white-artificial-stone-leaf-shaped-basin-with-rock-exterior/",
+                "ar": "https://gd-yien.com/ar/products/st020/",
+                "de": "https://gd-yien.com/de/products/st020/",
+                "fr": "https://gd-yien.com/fr/products/st020/",
+                "es": "https://gd-yien.com/es/products/st020/"
+            }
+        },
+        {
+            "mould_id": "ST021",
+            "representative_sku": "ST021",
+            "series": "ST",
+            "collection": "2026 Sculpted Rock Release",
+            "silhouette": "Oval / Sculpted",
+            "exterior_wall": "Sculpted raw-rock exterior wall, smooth inner bowl",
+            "dimensions_mm": {
+                "length": 440,
+                "width": 270,
+                "height": 140
+            },
+            "waste_hole_mm": 45,
+            "overflow": false,
+            "tap_hole": false,
+            "recommended_vanity_cm": "60–90 cm",
+            "export_carton": {
+                "cm": {
+                    "L": 50,
+                    "W": 33,
+                    "H": 20
+                },
+                "cbm_per_pc": 0.0330000000000000015543122344752191565930843353271484375,
+                "est_gross_weight_kg": 9.800000000000000710542735760100185871124267578125,
+                "factory_verified_benchmark": false,
+                "est_pcs_per_20gp": 848,
+                "est_pcs_per_40hq": 2060
+            },
+            "names": {
+                "en": "Curved-Rim Narrow Rock Oval Basin",
+                "ar": "حوض بيضاوي ضيق بحافة منحنية وملمس صخري ST021",
+                "de": "Schmales ovales Fels-Aufsatzbecken mit geschwungenem Rand ST021",
+                "fr": "Vasque ovale étroite bord courbé effet roche ST021",
+                "es": "Lavabo ovalado estrecho borde curvo textura roca ST021"
+            },
+            "spec_sheet_pdf_en_ar": "https://gd-yien.com/spec-sheet/st021/",
+            "images": {
+                "white_studio": "https://gd-yien.com/wp-content/uploads/2026/12/ST021.png",
+                "luxury_bathroom_scene": "https://gd-yien.com/wp-content/uploads/2026/12/YIEN-ST021-Luxury-Bathroom-Scene.jpg"
+            },
+            "urls": {
+                "en": "https://gd-yien.com/product/st021-white-artificial-stone-oval-basin-with-curved-rim-and-rock-exterior/",
+                "ar": "https://gd-yien.com/ar/products/st021/",
+                "de": "https://gd-yien.com/de/products/st021/",
+                "fr": "https://gd-yien.com/fr/products/st021/",
+                "es": "https://gd-yien.com/es/products/st021/"
+            }
+        },
+        {
+            "mould_id": "ST022",
+            "representative_sku": "ST022",
+            "series": "ST",
+            "collection": "2026 Sculpted Rock Release",
+            "silhouette": "Square / Rectangular",
+            "exterior_wall": "Sculpted raw-rock exterior wall, smooth inner bowl",
+            "dimensions_mm": {
+                "length": 390,
+                "width": 390,
+                "height": 160
+            },
+            "waste_hole_mm": 45,
+            "overflow": false,
+            "tap_hole": false,
+            "recommended_vanity_cm": "60–100 cm / Twin 120+",
+            "export_carton": {
+                "cm": {
+                    "L": 45,
+                    "W": 45,
+                    "H": 22
+                },
+                "cbm_per_pc": 0.0446000000000000007549516567451064474880695343017578125,
+                "est_gross_weight_kg": 12.199999999999999289457264239899814128875732421875,
+                "factory_verified_benchmark": false,
+                "est_pcs_per_20gp": 627,
+                "est_pcs_per_40hq": 1524
+            },
+            "names": {
+                "en": "Square Pebble Rock-Exterior Basin",
+                "ar": "حوض مربع بحواف ناعمة وملمس صخري ST022",
+                "de": "Quadratisches Kiesel-Aufsatzbecken mit Felsstruktur ST022",
+                "fr": "Vasque carrée galet texture roche ST022",
+                "es": "Lavabo cuadrado canto rodado textura roca ST022"
+            },
+            "spec_sheet_pdf_en_ar": "https://gd-yien.com/spec-sheet/st022/",
+            "images": {
+                "white_studio": "https://gd-yien.com/wp-content/uploads/2026/12/ST022.png",
+                "luxury_bathroom_scene": "https://gd-yien.com/wp-content/uploads/2026/12/YIEN-ST022-Luxury-Bathroom-Scene.jpg"
+            },
+            "urls": {
+                "en": "https://gd-yien.com/product/st022-white-artificial-stone-square-pebble-basin-with-rock-exterior/",
+                "ar": "https://gd-yien.com/ar/products/st022/",
+                "de": "https://gd-yien.com/de/products/st022/",
+                "fr": "https://gd-yien.com/fr/products/st022/",
+                "es": "https://gd-yien.com/es/products/st022/"
+            }
+        },
+        {
+            "mould_id": "ST023",
+            "representative_sku": "ST023",
+            "series": "ST",
+            "collection": "2026 Sculpted Rock Release",
+            "silhouette": "Oval / Sculpted",
+            "exterior_wall": "Sculpted raw-rock exterior wall, smooth inner bowl",
+            "dimensions_mm": {
+                "length": 520,
+                "width": 400,
+                "height": 120
+            },
+            "waste_hole_mm": 45,
+            "overflow": false,
+            "tap_hole": false,
+            "recommended_vanity_cm": "80–120 cm",
+            "export_carton": {
+                "cm": {
+                    "L": 58,
+                    "W": 46,
+                    "H": 18
+                },
+                "cbm_per_pc": 0.04800000000000000099920072216264088638126850128173828125,
+                "est_gross_weight_kg": 12.5999999999999996447286321199499070644378662109375,
+                "factory_verified_benchmark": false,
+                "est_pcs_per_20gp": 583,
+                "est_pcs_per_40hq": 1416
+            },
+            "names": {
+                "en": "Thick-Rim Rock-Exterior Oval Basin",
+                "ar": "حوض بيضاوي بحافة سميكة وملمس صخري ST023",
+                "de": "Ovales Fels-Aufsatzbecken mit starkem 15-mm-Rand ST023",
+                "fr": "Vasque ovale rebord épais 15 mm effet roche ST023",
+                "es": "Lavabo ovalado borde grueso 15 mm textura roca ST023"
+            },
+            "spec_sheet_pdf_en_ar": "https://gd-yien.com/spec-sheet/st023/",
+            "images": {
+                "white_studio": "https://gd-yien.com/wp-content/uploads/2026/12/ST023.png",
+                "luxury_bathroom_scene": "https://gd-yien.com/wp-content/uploads/2026/12/YIEN-ST023-Luxury-Bathroom-Scene.jpg"
+            },
+            "urls": {
+                "en": "https://gd-yien.com/product/st023-white-artificial-stone-oval-basin-with-thick-rim-and-rock-exterior/",
+                "ar": "https://gd-yien.com/ar/products/st023/",
+                "de": "https://gd-yien.com/de/products/st023/",
+                "fr": "https://gd-yien.com/fr/products/st023/",
+                "es": "https://gd-yien.com/es/products/st023/"
+            }
+        },
+        {
+            "mould_id": "ST024",
+            "representative_sku": "ST024",
+            "series": "ST",
+            "collection": "2026 Sculpted Rock Release",
+            "silhouette": "Square / Rectangular",
+            "exterior_wall": "Sculpted raw-rock exterior wall, smooth inner bowl",
+            "dimensions_mm": {
+                "length": 510,
+                "width": 360,
+                "height": 120
+            },
+            "waste_hole_mm": 45,
+            "overflow": false,
+            "tap_hole": false,
+            "recommended_vanity_cm": "80–120 cm",
+            "export_carton": {
+                "cm": {
+                    "L": 57,
+                    "W": 42,
+                    "H": 18
+                },
+                "cbm_per_pc": 0.0430999999999999994226840271949185989797115325927734375,
+                "est_gross_weight_kg": 11.4000000000000003552713678800500929355621337890625,
+                "factory_verified_benchmark": false,
+                "est_pcs_per_20gp": 649,
+                "est_pcs_per_40hq": 1577
+            },
+            "names": {
+                "en": "Rounded Rectangular Rock Basin",
+                "ar": "حوض مستطيل بزوايا ناعمة وملمس صخري ST024",
+                "de": "Abgerundetes Rechteck-Aufsatzbecken mit Felsstruktur ST024",
+                "fr": "Vasque rectangulaire arrondie texture roche ST024",
+                "es": "Lavabo rectangular redondeado textura roca ST024"
+            },
+            "spec_sheet_pdf_en_ar": "https://gd-yien.com/spec-sheet/st024/",
+            "images": {
+                "white_studio": "https://gd-yien.com/wp-content/uploads/2026/12/ST024.png",
+                "luxury_bathroom_scene": "https://gd-yien.com/wp-content/uploads/2026/12/YIEN-ST024-Luxury-Bathroom-Scene.jpg"
+            },
+            "urls": {
+                "en": "https://gd-yien.com/product/st024-white-artificial-stone-rounded-rectangular-basin-with-rock-exterior/",
+                "ar": "https://gd-yien.com/ar/products/st024/",
+                "de": "https://gd-yien.com/de/products/st024/",
+                "fr": "https://gd-yien.com/fr/products/st024/",
+                "es": "https://gd-yien.com/es/products/st024/"
+            }
+        },
+        {
+            "mould_id": "ST025",
+            "representative_sku": "ST025",
+            "series": "ST",
+            "collection": "2026 Sculpted Rock Release",
+            "silhouette": "Oval / Sculpted",
+            "exterior_wall": "Sculpted raw-rock exterior wall, smooth inner bowl",
+            "dimensions_mm": {
+                "length": 670,
+                "width": 400,
+                "height": 120
+            },
+            "waste_hole_mm": 45,
+            "overflow": false,
+            "tap_hole": false,
+            "recommended_vanity_cm": "100–150 cm",
+            "export_carton": {
+                "cm": {
+                    "L": 73,
+                    "W": 46,
+                    "H": 18
+                },
+                "cbm_per_pc": 0.060400000000000002298161660974074038676917552947998046875,
+                "est_gross_weight_kg": 13.5,
+                "factory_verified_benchmark": false,
+                "est_pcs_per_20gp": 463,
+                "est_pcs_per_40hq": 1125
+            },
+            "names": {
+                "en": "Wide Oval Basin with Side Deck",
+                "ar": "حوض بيضاوي عريض 670 مم برف جانبي مدمج ST025",
+                "de": "Breites 670-mm-Ovalbecken mit integrierter Seitenablage ST025",
+                "fr": "Grande vasque ovale 670 mm avec plage latérale intégrée ST025",
+                "es": "Lavabo ovalado ancho 670 mm con repisa lateral integrada ST025"
+            },
+            "spec_sheet_pdf_en_ar": "https://gd-yien.com/spec-sheet/st025/",
+            "images": {
+                "white_studio": "https://gd-yien.com/wp-content/uploads/2026/12/ST025.png",
+                "luxury_bathroom_scene": "https://gd-yien.com/wp-content/uploads/2026/12/YIEN-ST025-Luxury-Bathroom-Scene.jpg"
+            },
+            "urls": {
+                "en": "https://gd-yien.com/product/st025-white-artificial-stone-wide-oval-basin-with-integrated-side-deck/",
+                "ar": "https://gd-yien.com/ar/products/st025/",
+                "de": "https://gd-yien.com/de/products/st025/",
+                "fr": "https://gd-yien.com/fr/products/st025/",
+                "es": "https://gd-yien.com/es/products/st025/"
+            }
+        },
+        {
+            "mould_id": "XT001",
+            "representative_sku": "XT001",
+            "series": "XT",
+            "collection": "2026 Sculpted Rock Release",
+            "silhouette": "Round",
+            "exterior_wall": "Sculpted raw-rock exterior wall, smooth inner bowl",
+            "dimensions_mm": {
+                "length": 400,
+                "width": 400,
+                "height": 130
+            },
+            "waste_hole_mm": 45,
+            "overflow": false,
+            "tap_hole": false,
+            "recommended_vanity_cm": "70–100 cm / Twin 120+",
+            "export_carton": {
+                "cm": {
+                    "L": 46,
+                    "W": 46,
+                    "H": 19
+                },
+                "cbm_per_pc": 0.04019999999999999962252417162744677625596523284912109375,
+                "est_gross_weight_kg": 11.199999999999999289457264239899814128875732421875,
+                "factory_verified_benchmark": false,
+                "est_pcs_per_20gp": 696,
+                "est_pcs_per_40hq": 1691
+            },
+            "names": {
+                "en": "Scalloped Petal-Rim Round Basin",
+                "ar": "حوض دائري فني بحافة بتلات متموجة XT001",
+                "de": "Rundes Blütenrand-Aufsatzbecken XT001",
+                "fr": "Vasque ronde bord festonné pétales XT001",
+                "es": "Lavabo redondo borde ondulado pétalos XT001"
+            },
+            "spec_sheet_pdf_en_ar": "https://gd-yien.com/spec-sheet/xt001/",
+            "images": {
+                "white_studio": "https://gd-yien.com/wp-content/uploads/2026/12/XT001.png",
+                "luxury_bathroom_scene": "https://gd-yien.com/wp-content/uploads/2026/12/YIEN-XT001-Luxury-Bathroom-Scene.jpg"
+            },
+            "urls": {
+                "en": "https://gd-yien.com/product/xt001-white-artificial-stone-basin-with-scalloped-rim/",
+                "ar": "https://gd-yien.com/ar/products/xt001/",
+                "de": "https://gd-yien.com/de/products/xt001/",
+                "fr": "https://gd-yien.com/fr/products/xt001/",
+                "es": "https://gd-yien.com/es/products/xt001/"
+            }
+        },
+        {
+            "mould_id": "ST016",
+            "representative_sku": "ST016",
+            "series": "ST",
+            "collection": "Core Proprietary Series",
+            "silhouette": "Round",
+            "exterior_wall": "Sculpted raw-rock exterior wall, smooth inner bowl",
+            "dimensions_mm": {
+                "length": 400,
+                "width": 400,
+                "height": 160
+            },
+            "waste_hole_mm": 45,
+            "overflow": false,
+            "tap_hole": false,
+            "recommended_vanity_cm": "60–100 cm / Twin 120+",
+            "export_carton": {
+                "cm": {
+                    "L": 46,
+                    "W": 46,
+                    "H": 22
+                },
+                "cbm_per_pc": 0.0466000000000000025313084961453569121658802032470703125,
+                "est_gross_weight_kg": 12.5,
+                "factory_verified_benchmark": false,
+                "est_pcs_per_20gp": 600,
+                "est_pcs_per_40hq": 1459
+            },
+            "names": {
+                "en": "Deep Round Rock-Exterior Basin",
+                "ar": "حوض دائري عميق بملمس صخري ST016",
+                "de": "Tiefes rundes Fels-Aufsatzbecken ST016",
+                "fr": "Vasque ronde profonde texture roche ST016",
+                "es": "Lavabo redondo profundo textura roca ST016"
+            },
+            "spec_sheet_pdf_en_ar": "https://gd-yien.com/spec-sheet/st016/",
+            "images": {
+                "white_studio": "https://gd-yien.com/wp-content/uploads/2026/10/ST016-1.jpg",
+                "luxury_bathroom_scene": "https://gd-yien.com/wp-content/uploads/2026/12/YIEN-ST016-Luxury-Bathroom-Scene.jpg"
+            },
+            "urls": {
+                "en": "https://gd-yien.com/product/st016-artificial-stone-basin/",
+                "ar": "https://gd-yien.com/ar/products/st016/",
+                "de": "https://gd-yien.com/de/products/st016/",
+                "fr": "https://gd-yien.com/fr/products/st016/",
+                "es": "https://gd-yien.com/es/products/st016/"
+            }
+        },
+        {
+            "mould_id": "ST003",
+            "representative_sku": "ST003-01",
+            "series": "ST",
+            "collection": "Core Proprietary Series",
+            "silhouette": "Oval / Sculpted",
+            "exterior_wall": "Micro-textured / dimpled or smooth exterior wall, smooth inner bowl",
+            "dimensions_mm": {
+                "length": 515,
+                "width": 360,
+                "height": 130
+            },
+            "waste_hole_mm": 45,
+            "overflow": false,
+            "tap_hole": false,
+            "recommended_vanity_cm": "80–120 cm",
+            "export_carton": {
+                "cm": {
+                    "L": 58,
+                    "W": 42,
+                    "H": 19
+                },
+                "cbm_per_pc": 0.046300000000000000877076189453873666934669017791748046875,
+                "est_gross_weight_kg": 10.800000000000000710542735760100185871124267578125,
+                "factory_verified_benchmark": false,
+                "est_pcs_per_20gp": 604,
+                "est_pcs_per_40hq": 1468
+            },
+            "names": {
+                "en": "Balanced Oval Dimpled Basin",
+                "ar": "حوض بيضاوي متوازن بجدار منقّر ST003-01",
+                "de": "Ausgewogenes ovales Aufsatzbecken mit Hammerschlag-Struktur ST003-01",
+                "fr": "Vasque ovale équilibrée paroi martelée ST003-01",
+                "es": "Lavabo ovalado equilibrado pared martillada ST003-01"
+            },
+            "spec_sheet_pdf_en_ar": "https://gd-yien.com/spec-sheet/st003/",
+            "images": {
+                "white_studio": "https://gd-yien.com/wp-content/uploads/2026/10/ST003-1.jpg",
+                "luxury_bathroom_scene": "https://gd-yien.com/wp-content/uploads/2026/12/YIEN-ST003-Luxury-Bathroom-Scene.jpg"
+            },
+            "urls": {
+                "en": "https://gd-yien.com/product/st003-01-artificial-stone-basin/",
+                "ar": "https://gd-yien.com/ar/products/st003-01/",
+                "de": "https://gd-yien.com/de/products/st003-01/",
+                "fr": "https://gd-yien.com/fr/products/st003-01/",
+                "es": "https://gd-yien.com/es/products/st003-01/"
+            }
+        },
+        {
+            "mould_id": "ST006",
+            "representative_sku": "ST006-01",
+            "series": "ST",
+            "collection": "Core Proprietary Series",
+            "silhouette": "Round",
+            "exterior_wall": "Micro-textured / dimpled or smooth exterior wall, smooth inner bowl",
+            "dimensions_mm": {
+                "length": 370,
+                "width": 370,
+                "height": 135
+            },
+            "waste_hole_mm": 45,
+            "overflow": false,
+            "tap_hole": false,
+            "recommended_vanity_cm": "60–90 cm / Twin 120+",
+            "export_carton": {
+                "cm": {
+                    "L": 43,
+                    "W": 43,
+                    "H": 20
+                },
+                "cbm_per_pc": 0.036999999999999998168132009368491708301007747650146484375,
+                "est_gross_weight_kg": 9.199999999999999289457264239899814128875732421875,
+                "factory_verified_benchmark": false,
+                "est_pcs_per_20gp": 756,
+                "est_pcs_per_40hq": 1837
+            },
+            "names": {
+                "en": "Compact Round Dimpled Basin",
+                "ar": "حوض دائري صغير بجدار منقّر ST006-01",
+                "de": "Kompaktes rundes Aufsatzbecken mit Hammerschlag-Optik ST006-01",
+                "fr": "Vasque ronde compacte paroi martelée ST006-01",
+                "es": "Lavabo redondo compacto pared martillada ST006-01"
+            },
+            "spec_sheet_pdf_en_ar": "https://gd-yien.com/spec-sheet/st006/",
+            "images": {
+                "white_studio": "https://gd-yien.com/wp-content/uploads/2026/10/ST006-1.jpg",
+                "luxury_bathroom_scene": "https://gd-yien.com/wp-content/uploads/2026/12/YIEN-ST006-Luxury-Bathroom-Scene.jpg"
+            },
+            "urls": {
+                "en": "https://gd-yien.com/product/st006-01-artificial-stone-basin/",
+                "ar": "https://gd-yien.com/ar/products/st006-01/",
+                "de": "https://gd-yien.com/de/products/st006-01/",
+                "fr": "https://gd-yien.com/fr/products/st006-01/",
+                "es": "https://gd-yien.com/es/products/st006-01/"
+            }
+        },
+        {
+            "mould_id": "ST002",
+            "representative_sku": "ST002-01",
+            "series": "ST",
+            "collection": "Core Proprietary Series",
+            "silhouette": "Oval / Sculpted",
+            "exterior_wall": "Sculpted raw-rock exterior wall, smooth inner bowl",
+            "dimensions_mm": {
+                "length": 500,
+                "width": 400,
+                "height": 150
+            },
+            "waste_hole_mm": 45,
+            "overflow": false,
+            "tap_hole": false,
+            "recommended_vanity_cm": "80–120 cm",
+            "export_carton": {
+                "cm": {
+                    "L": 53,
+                    "W": 42,
+                    "H": 21
+                },
+                "cbm_per_pc": 0.046699999999999998456789995771032408811151981353759765625,
+                "est_gross_weight_kg": 10,
+                "factory_verified_benchmark": true,
+                "est_pcs_per_20gp": 599,
+                "est_pcs_per_40hq": 1456
+            },
+            "names": {
+                "en": "Classic Wide Oval Rock Basin",
+                "ar": "حوض بيضاوي واسع كلاسيكي بملمس صخري ST002-01",
+                "de": "Klassisches breites Ovalbecken mit Felsstruktur ST002-01",
+                "fr": "Vasque ovale large classique texture roche ST002-01",
+                "es": "Lavabo ovalado ancho clásico textura roca ST002-01"
+            },
+            "spec_sheet_pdf_en_ar": "https://gd-yien.com/spec-sheet/st002/",
+            "images": {
+                "white_studio": "https://gd-yien.com/wp-content/uploads/2026/10/ST002-1.jpg",
+                "luxury_bathroom_scene": "https://gd-yien.com/wp-content/uploads/2026/12/YIEN-ST002-Luxury-Bathroom-Scene.jpg"
+            },
+            "urls": {
+                "en": "https://gd-yien.com/product/st002-01-artificial-stone-basin/",
+                "ar": "https://gd-yien.com/ar/products/st002-01/",
+                "de": "https://gd-yien.com/de/products/st002-01/",
+                "fr": "https://gd-yien.com/fr/products/st002-01/",
+                "es": "https://gd-yien.com/es/products/st002-01/"
+            }
+        },
+        {
+            "mould_id": "ST005",
+            "representative_sku": "ST005-01",
+            "series": "ST",
+            "collection": "Core Proprietary Series",
+            "silhouette": "Oval / Sculpted",
+            "exterior_wall": "Sculpted raw-rock exterior wall, smooth inner bowl",
+            "dimensions_mm": {
+                "length": 620,
+                "width": 370,
+                "height": 175
+            },
+            "waste_hole_mm": 45,
+            "overflow": false,
+            "tap_hole": false,
+            "recommended_vanity_cm": "90–140 cm",
+            "export_carton": {
+                "cm": {
+                    "L": 68,
+                    "W": 41,
+                    "H": 24
+                },
+                "cbm_per_pc": 0.06690000000000000113242748511765967123210430145263671875,
+                "est_gross_weight_kg": 11,
+                "factory_verified_benchmark": true,
+                "est_pcs_per_20gp": 418,
+                "est_pcs_per_40hq": 1016
+            },
+            "names": {
+                "en": "620mm Deep Boat Oval Statement Basin",
+                "ar": "حوض بيضاوي كبير فاخر عميق 620 مم ST005-01",
+                "de": "620 mm tiefes Bootsform-Statement-Waschbecken ST005-01",
+                "fr": "Grande vasque bateau profonde 620 mm ST005-01",
+                "es": "Lavabo barco ovalado profundo 620 mm ST005-01"
+            },
+            "spec_sheet_pdf_en_ar": "https://gd-yien.com/spec-sheet/st005/",
+            "images": {
+                "white_studio": "https://gd-yien.com/wp-content/uploads/2026/10/ST005-1.jpg",
+                "luxury_bathroom_scene": "https://gd-yien.com/wp-content/uploads/2026/12/YIEN-ST005-Luxury-Bathroom-Scene.jpg"
+            },
+            "urls": {
+                "en": "https://gd-yien.com/product/st005-01-artificial-stone-basin/",
+                "ar": "https://gd-yien.com/ar/products/st005-01/",
+                "de": "https://gd-yien.com/de/products/st005-01/",
+                "fr": "https://gd-yien.com/fr/products/st005-01/",
+                "es": "https://gd-yien.com/es/products/st005-01/"
+            }
+        },
+        {
+            "mould_id": "ST001",
+            "representative_sku": "ST001-01",
+            "series": "ST",
+            "collection": "Core Proprietary Series",
+            "silhouette": "Square / Rectangular",
+            "exterior_wall": "Micro-textured / dimpled or smooth exterior wall, smooth inner bowl",
+            "dimensions_mm": {
+                "length": 520,
+                "width": 365,
+                "height": 130
+            },
+            "waste_hole_mm": 45,
+            "overflow": false,
+            "tap_hole": false,
+            "recommended_vanity_cm": "80–120 cm",
+            "export_carton": {
+                "cm": {
+                    "L": 58,
+                    "W": 43,
+                    "H": 19
+                },
+                "cbm_per_pc": 0.04739999999999999769073610877967439591884613037109375,
+                "est_gross_weight_kg": 11,
+                "factory_verified_benchmark": false,
+                "est_pcs_per_20gp": 590,
+                "est_pcs_per_40hq": 1434
+            },
+            "names": {
+                "en": "Rectangular Dimpled-Wall Basin",
+                "ar": "حوض مستطيل بجدار منقّر ST001-01",
+                "de": "Rechteckiges Aufsatzbecken mit gehämmerter Außenwand ST001-01",
+                "fr": "Vasque rectangulaire paroi martelée ST001-01",
+                "es": "Lavabo rectangular pared martillada ST001-01"
+            },
+            "spec_sheet_pdf_en_ar": "https://gd-yien.com/spec-sheet/st001/",
+            "images": {
+                "white_studio": "https://gd-yien.com/wp-content/plugins/yien-finish-studio/data/m/ST001.webp",
+                "luxury_bathroom_scene": null
+            },
+            "urls": {
+                "en": "https://gd-yien.com/product/st001-01-artificial-stone-basin/",
+                "ar": "https://gd-yien.com/ar/products/st001-01/",
+                "de": "https://gd-yien.com/de/products/st001-01/",
+                "fr": "https://gd-yien.com/fr/products/st001-01/",
+                "es": "https://gd-yien.com/es/products/st001-01/"
+            }
+        },
+        {
+            "mould_id": "ST004",
+            "representative_sku": "ST004-01",
+            "series": "ST",
+            "collection": "Core Proprietary Series",
+            "silhouette": "Oval / Sculpted",
+            "exterior_wall": "Sculpted raw-rock exterior wall, smooth inner bowl",
+            "dimensions_mm": {
+                "length": 550,
+                "width": 340,
+                "height": 120
+            },
+            "waste_hole_mm": 45,
+            "overflow": false,
+            "tap_hole": false,
+            "recommended_vanity_cm": "80–120 cm",
+            "export_carton": {
+                "cm": {
+                    "L": 61,
+                    "W": 40,
+                    "H": 18
+                },
+                "cbm_per_pc": 0.043900000000000001521005543736464460380375385284423828125,
+                "est_gross_weight_kg": 10.5999999999999996447286321199499070644378662109375,
+                "factory_verified_benchmark": false,
+                "est_pcs_per_20gp": 637,
+                "est_pcs_per_40hq": 1548
+            },
+            "names": {
+                "en": "Slim 550mm Wide-Rim Oval Basin",
+                "ar": "حوض بيضاوي رفيع منخفض 550 مم ST004-01",
+                "de": "Schlankes 550-mm-Ovalbecken mit flachem Profil ST004-01",
+                "fr": "Vasque ovale fine profil bas 550 mm ST004-01",
+                "es": "Lavabo ovalado esbelto perfil bajo 550 mm ST004-01"
+            },
+            "spec_sheet_pdf_en_ar": "https://gd-yien.com/spec-sheet/st004/",
+            "images": {
+                "white_studio": "https://gd-yien.com/wp-content/plugins/yien-finish-studio/data/m/ST004.webp",
+                "luxury_bathroom_scene": null
+            },
+            "urls": {
+                "en": "https://gd-yien.com/product/st004-01-artificial-stone-basin/",
+                "ar": "https://gd-yien.com/ar/products/st004-01/",
+                "de": "https://gd-yien.com/de/products/st004-01/",
+                "fr": "https://gd-yien.com/fr/products/st004-01/",
+                "es": "https://gd-yien.com/es/products/st004-01/"
+            }
+        },
+        {
+            "mould_id": "ST007",
+            "representative_sku": "ST007-01",
+            "series": "ST",
+            "collection": "Core Proprietary Series",
+            "silhouette": "Square / Rectangular",
+            "exterior_wall": "Sculpted raw-rock exterior wall, smooth inner bowl",
+            "dimensions_mm": {
+                "length": 500,
+                "width": 370,
+                "height": 145
+            },
+            "waste_hole_mm": 45,
+            "overflow": false,
+            "tap_hole": false,
+            "recommended_vanity_cm": "80–120 cm",
+            "export_carton": {
+                "cm": {
+                    "L": 56,
+                    "W": 43,
+                    "H": 21
+                },
+                "cbm_per_pc": 0.050599999999999999145128271038629463873803615570068359375,
+                "est_gross_weight_kg": 11.4000000000000003552713678800500929355621337890625,
+                "factory_verified_benchmark": false,
+                "est_pcs_per_20gp": 553,
+                "est_pcs_per_40hq": 1343
+            },
+            "names": {
+                "en": "Tapered Rectangular Rock Basin",
+                "ar": "حوض مستطيل بحافة صخرية ST007-01",
+                "de": "Konisches Rechteckbecken mit Fels-Außenstruktur ST007-01",
+                "fr": "Vasque rectangulaire fuselée effet roche ST007-01",
+                "es": "Lavabo rectangular cónico textura roca ST007-01"
+            },
+            "spec_sheet_pdf_en_ar": "https://gd-yien.com/spec-sheet/st007/",
+            "images": {
+                "white_studio": "https://gd-yien.com/wp-content/plugins/yien-finish-studio/data/m/ST007.webp",
+                "luxury_bathroom_scene": null
+            },
+            "urls": {
+                "en": "https://gd-yien.com/product/st007-01-artificial-stone-basin/",
+                "ar": "https://gd-yien.com/ar/products/st007-01/",
+                "de": "https://gd-yien.com/de/products/st007-01/",
+                "fr": "https://gd-yien.com/fr/products/st007-01/",
+                "es": "https://gd-yien.com/es/products/st007-01/"
+            }
+        },
+        {
+            "mould_id": "ST008",
+            "representative_sku": "ST008-01",
+            "series": "ST",
+            "collection": "Core Proprietary Series",
+            "silhouette": "Round",
+            "exterior_wall": "Micro-textured / dimpled or smooth exterior wall, smooth inner bowl",
+            "dimensions_mm": {
+                "length": 360,
+                "width": 360,
+                "height": 160
+            },
+            "waste_hole_mm": 45,
+            "overflow": false,
+            "tap_hole": false,
+            "recommended_vanity_cm": "60–90 cm / Twin 120+",
+            "export_carton": {
+                "cm": {
+                    "L": 44,
+                    "W": 44,
+                    "H": 22
+                },
+                "cbm_per_pc": 0.0425999999999999989785948173448559828102588653564453125,
+                "est_gross_weight_kg": 9.5,
+                "factory_verified_benchmark": true,
+                "est_pcs_per_20gp": 657,
+                "est_pcs_per_40hq": 1596
+            },
+            "names": {
+                "en": "Deep Round Compact Bowl",
+                "ar": "حوض دائري صغير عميق 360 مم ST008-01",
+                "de": "Tiefes kompaktes Rundbecken 360 mm ST008-01",
+                "fr": "Vasque ronde compacte profonde 360 mm ST008-01",
+                "es": "Lavabo redondo compacto profundo 360 mm ST008-01"
+            },
+            "spec_sheet_pdf_en_ar": "https://gd-yien.com/spec-sheet/st008/",
+            "images": {
+                "white_studio": "https://gd-yien.com/wp-content/plugins/yien-finish-studio/data/m/ST008.webp",
+                "luxury_bathroom_scene": null
+            },
+            "urls": {
+                "en": "https://gd-yien.com/product/st008-01-artificial-stone-basin/",
+                "ar": "https://gd-yien.com/ar/products/st008-01/",
+                "de": "https://gd-yien.com/de/products/st008-01/",
+                "fr": "https://gd-yien.com/fr/products/st008-01/",
+                "es": "https://gd-yien.com/es/products/st008-01/"
+            }
+        },
+        {
+            "mould_id": "ST009",
+            "representative_sku": "ST009-01",
+            "series": "ST",
+            "collection": "Core Proprietary Series",
+            "silhouette": "Oval / Sculpted",
+            "exterior_wall": "Micro-textured / dimpled or smooth exterior wall, smooth inner bowl",
+            "dimensions_mm": {
+                "length": 490,
+                "width": 380,
+                "height": 125
+            },
+            "waste_hole_mm": 45,
+            "overflow": false,
+            "tap_hole": false,
+            "recommended_vanity_cm": "80–110 cm",
+            "export_carton": {
+                "cm": {
+                    "L": 55,
+                    "W": 44,
+                    "H": 19
+                },
+                "cbm_per_pc": 0.04599999999999999922284388276239042170345783233642578125,
+                "est_gross_weight_kg": 10.4000000000000003552713678800500929355621337890625,
+                "factory_verified_benchmark": false,
+                "est_pcs_per_20gp": 608,
+                "est_pcs_per_40hq": 1478
+            },
+            "names": {
+                "en": "Low-Profile Wide Oval Basin",
+                "ar": "حوض بيضاوي عريض منخفض الارتفاع ST009-01",
+                "de": "Flaches breites Oval-Aufsatzbecken ST009-01",
+                "fr": "Vasque ovale large profil bas ST009-01",
+                "es": "Lavabo ovalado ancho perfil bajo ST009-01"
+            },
+            "spec_sheet_pdf_en_ar": "https://gd-yien.com/spec-sheet/st009/",
+            "images": {
+                "white_studio": "https://gd-yien.com/wp-content/plugins/yien-finish-studio/data/m/ST009.webp",
+                "luxury_bathroom_scene": null
+            },
+            "urls": {
+                "en": "https://gd-yien.com/product/st009-01-artificial-stone-basin/",
+                "ar": "https://gd-yien.com/ar/products/st009-01/",
+                "de": "https://gd-yien.com/de/products/st009-01/",
+                "fr": "https://gd-yien.com/fr/products/st009-01/",
+                "es": "https://gd-yien.com/es/products/st009-01/"
+            }
+        },
+        {
+            "mould_id": "ST010",
+            "representative_sku": "ST010-2",
+            "series": "ST",
+            "collection": "Core Proprietary Series",
+            "silhouette": "Oval / Sculpted",
+            "exterior_wall": "Micro-textured / dimpled or smooth exterior wall, smooth inner bowl",
+            "dimensions_mm": {
+                "length": 490,
+                "width": 360,
+                "height": 135
+            },
+            "waste_hole_mm": 45,
+            "overflow": false,
+            "tap_hole": false,
+            "recommended_vanity_cm": "80–110 cm",
+            "export_carton": {
+                "cm": {
+                    "L": 55,
+                    "W": 42,
+                    "H": 20
+                },
+                "cbm_per_pc": 0.046199999999999998012700785920969792641699314117431640625,
+                "est_gross_weight_kg": 10.5,
+                "factory_verified_benchmark": false,
+                "est_pcs_per_20gp": 606,
+                "est_pcs_per_40hq": 1471
+            },
+            "names": {
+                "en": "Classic Multi-Finish Oval Basin",
+                "ar": "حوض بيضاوي كلاسيكي متعدد النقوش ST010-2",
+                "de": "Klassisches Multi-Finish-Ovalbecken ST010-2",
+                "fr": "Vasque ovale classique multi-finitions ST010-2",
+                "es": "Lavabo ovalado clásico multi-acabados ST010-2"
+            },
+            "spec_sheet_pdf_en_ar": "https://gd-yien.com/spec-sheet/st010/",
+            "images": {
+                "white_studio": "https://gd-yien.com/wp-content/uploads/2026/10/ST010-2.jpg",
+                "luxury_bathroom_scene": null
+            },
+            "urls": {
+                "en": "https://gd-yien.com/product/st010-2-oval-countertop-basin/",
+                "ar": "https://gd-yien.com/ar/products/st010-2/",
+                "de": "https://gd-yien.com/de/products/st010-2/",
+                "fr": "https://gd-yien.com/fr/products/st010-2/",
+                "es": "https://gd-yien.com/es/products/st010-2/"
+            }
+        },
+        {
+            "mould_id": "ST011",
+            "representative_sku": "ST011-01",
+            "series": "ST",
+            "collection": "Core Proprietary Series",
+            "silhouette": "Oval / Sculpted",
+            "exterior_wall": "Micro-textured / dimpled or smooth exterior wall, smooth inner bowl",
+            "dimensions_mm": {
+                "length": 490,
+                "width": 360,
+                "height": 130
+            },
+            "waste_hole_mm": 45,
+            "overflow": false,
+            "tap_hole": false,
+            "recommended_vanity_cm": "80–110 cm",
+            "export_carton": {
+                "cm": {
+                    "L": 55,
+                    "W": 42,
+                    "H": 19
+                },
+                "cbm_per_pc": 0.043900000000000001521005543736464460380375385284423828125,
+                "est_gross_weight_kg": 10.199999999999999289457264239899814128875732421875,
+                "factory_verified_benchmark": false,
+                "est_pcs_per_20gp": 637,
+                "est_pcs_per_40hq": 1548
+            },
+            "names": {
+                "en": "Stadium / Pill Oval Basin",
+                "ar": "حوض بيضاوي ممتد بتصميم عصري ST011-01",
+                "de": "Modernes Pill-Oval-Aufsatzwaschbecken ST011-01",
+                "fr": "Vasque ovale oblongue contemporaine ST011-01",
+                "es": "Lavabo ovalado cápsula contemporáneo ST011-01"
+            },
+            "spec_sheet_pdf_en_ar": "https://gd-yien.com/spec-sheet/st011/",
+            "images": {
+                "white_studio": "https://gd-yien.com/wp-content/plugins/yien-finish-studio/data/m/ST011.webp",
+                "luxury_bathroom_scene": null
+            },
+            "urls": {
+                "en": "https://gd-yien.com/product/st011-01-artificial-stone-basin/",
+                "ar": "https://gd-yien.com/ar/products/st011-01/",
+                "de": "https://gd-yien.com/de/products/st011-01/",
+                "fr": "https://gd-yien.com/fr/products/st011-01/",
+                "es": "https://gd-yien.com/es/products/st011-01/"
+            }
+        },
+        {
+            "mould_id": "ST012",
+            "representative_sku": "ST012-1",
+            "series": "ST",
+            "collection": "Core Proprietary Series",
+            "silhouette": "Square / Rectangular",
+            "exterior_wall": "Micro-textured / dimpled or smooth exterior wall, smooth inner bowl",
+            "dimensions_mm": {
+                "length": 370,
+                "width": 370,
+                "height": 125
+            },
+            "waste_hole_mm": 45,
+            "overflow": false,
+            "tap_hole": false,
+            "recommended_vanity_cm": "60–90 cm / Twin 120+",
+            "export_carton": {
+                "cm": {
+                    "L": 43,
+                    "W": 43,
+                    "H": 19
+                },
+                "cbm_per_pc": 0.035099999999999999256150573501145117916166782379150390625,
+                "est_gross_weight_kg": 8.800000000000000710542735760100185871124267578125,
+                "factory_verified_benchmark": false,
+                "est_pcs_per_20gp": 797,
+                "est_pcs_per_40hq": 1937
+            },
+            "names": {
+                "en": "Compact Rounded Square Basin",
+                "ar": "حوض مربع صغير بزوايا ناعمة ST012-1",
+                "de": "Kompaktes abgerundetes Quadratbecken ST012-1",
+                "fr": "Vasque carrée compacte coins doux ST012-1",
+                "es": "Lavabo cuadrado compacto esquinas suaves ST012-1"
+            },
+            "spec_sheet_pdf_en_ar": "https://gd-yien.com/spec-sheet/st012/",
+            "images": {
+                "white_studio": "https://gd-yien.com/wp-content/plugins/yien-finish-studio/data/m/ST012.webp",
+                "luxury_bathroom_scene": null
+            },
+            "urls": {
+                "en": "https://gd-yien.com/product/st012-1-artificial-stone-basin/",
+                "ar": "https://gd-yien.com/ar/products/st012-1/",
+                "de": "https://gd-yien.com/de/products/st012-1/",
+                "fr": "https://gd-yien.com/fr/products/st012-1/",
+                "es": "https://gd-yien.com/es/products/st012-1/"
+            }
+        },
+        {
+            "mould_id": "ST013",
+            "representative_sku": "ST013-1",
+            "series": "ST",
+            "collection": "Core Proprietary Series",
+            "silhouette": "Square / Rectangular",
+            "exterior_wall": "Sculpted raw-rock exterior wall, smooth inner bowl",
+            "dimensions_mm": {
+                "length": 455,
+                "width": 320,
+                "height": 135
+            },
+            "waste_hole_mm": 45,
+            "overflow": false,
+            "tap_hole": false,
+            "recommended_vanity_cm": "70–100 cm",
+            "export_carton": {
+                "cm": {
+                    "L": 52,
+                    "W": 38,
+                    "H": 20
+                },
+                "cbm_per_pc": 0.039500000000000000388578058618804789148271083831787109375,
+                "est_gross_weight_kg": 9.800000000000000710542735760100185871124267578125,
+                "factory_verified_benchmark": false,
+                "est_pcs_per_20gp": 708,
+                "est_pcs_per_40hq": 1721
+            },
+            "names": {
+                "en": "Compact Rectangular Rock Basin",
+                "ar": "حوض مستطيل مدمج بملمس صخري ST013-1",
+                "de": "Kompaktes Rechteckbecken mit Felsstruktur ST013-1",
+                "fr": "Vasque rectangulaire compacte effet roche ST013-1",
+                "es": "Lavabo rectangular compacto textura roca ST013-1"
+            },
+            "spec_sheet_pdf_en_ar": "https://gd-yien.com/spec-sheet/st013/",
+            "images": {
+                "white_studio": "https://gd-yien.com/wp-content/plugins/yien-finish-studio/data/m/ST013.webp",
+                "luxury_bathroom_scene": null
+            },
+            "urls": {
+                "en": "https://gd-yien.com/product/st013-1-artificial-stone-basin/",
+                "ar": "https://gd-yien.com/ar/products/st013-1/",
+                "de": "https://gd-yien.com/de/products/st013-1/",
+                "fr": "https://gd-yien.com/fr/products/st013-1/",
+                "es": "https://gd-yien.com/es/products/st013-1/"
+            }
+        },
+        {
+            "mould_id": "ST014",
+            "representative_sku": "ST014-1",
+            "series": "ST",
+            "collection": "Core Proprietary Series",
+            "silhouette": "Oval / Sculpted",
+            "exterior_wall": "Micro-textured / dimpled or smooth exterior wall, smooth inner bowl",
+            "dimensions_mm": {
+                "length": 420,
+                "width": 260,
+                "height": 140
+            },
+            "waste_hole_mm": 45,
+            "overflow": false,
+            "tap_hole": false,
+            "recommended_vanity_cm": "50–80 cm Cloakroom",
+            "export_carton": {
+                "cm": {
+                    "L": 48,
+                    "W": 32,
+                    "H": 20
+                },
+                "cbm_per_pc": 0.0307000000000000015931700403370996355079114437103271484375,
+                "est_gross_weight_kg": 8.199999999999999289457264239899814128875732421875,
+                "factory_verified_benchmark": false,
+                "est_pcs_per_20gp": 912,
+                "est_pcs_per_40hq": 2214
+            },
+            "names": {
+                "en": "Ultra-Slim 260mm Cloakroom Boat Basin",
+                "ar": "حوض نحيف 260 مم لحمامات الضيوف الضيقة ST014-1",
+                "de": "Ultraschlankes 260-mm-Gäste-WC-Waschbecken ST014-1",
+                "fr": "Lave-mains ultra-fin 260 mm forme bateau ST014-1",
+                "es": "Lavamanos ultraestrecho 260 mm forma barco ST014-1"
+            },
+            "spec_sheet_pdf_en_ar": "https://gd-yien.com/spec-sheet/st014/",
+            "images": {
+                "white_studio": "https://gd-yien.com/wp-content/plugins/yien-finish-studio/data/m/ST014.webp",
+                "luxury_bathroom_scene": null
+            },
+            "urls": {
+                "en": "https://gd-yien.com/product/st014-1-artificial-stone-basin/",
+                "ar": "https://gd-yien.com/ar/products/st014-1/",
+                "de": "https://gd-yien.com/de/products/st014-1/",
+                "fr": "https://gd-yien.com/fr/products/st014-1/",
+                "es": "https://gd-yien.com/es/products/st014-1/"
+            }
+        },
+        {
+            "mould_id": "ST017",
+            "representative_sku": "ST017",
+            "series": "ST",
+            "collection": "Core Proprietary Series",
+            "silhouette": "Oval / Sculpted",
+            "exterior_wall": "Sculpted raw-rock exterior wall, smooth inner bowl",
+            "dimensions_mm": {
+                "length": 510,
+                "width": 380,
+                "height": 180
+            },
+            "waste_hole_mm": 45,
+            "overflow": false,
+            "tap_hole": false,
+            "recommended_vanity_cm": "80–120 cm",
+            "export_carton": {
+                "cm": {
+                    "L": 57,
+                    "W": 44,
+                    "H": 24
+                },
+                "cbm_per_pc": 0.060199999999999996569410853908266290090978145599365234375,
+                "est_gross_weight_kg": 8.5,
+                "factory_verified_benchmark": true,
+                "est_pcs_per_20gp": 465,
+                "est_pcs_per_40hq": 1129
+            },
+            "names": {
+                "en": "180mm Deep Asymmetric Sculpted Bowl",
+                "ar": "حوض منحوت عميق 180 مم ST017",
+                "de": "180 mm tiefes asymmetrisches Skulptur-Waschbecken ST017",
+                "fr": "Vasque sculptée asymétrique profonde 180 mm ST017",
+                "es": "Lavabo escultórico asimétrico profundo 180 mm ST017"
+            },
+            "spec_sheet_pdf_en_ar": "https://gd-yien.com/spec-sheet/st017/",
+            "images": {
+                "white_studio": "https://gd-yien.com/wp-content/plugins/yien-finish-studio/data/m/ST017.webp",
+                "luxury_bathroom_scene": null
+            },
+            "urls": {
+                "en": "https://gd-yien.com/product/st017-artificial-stone-basin/",
+                "ar": "https://gd-yien.com/ar/products/st017/",
+                "de": "https://gd-yien.com/de/products/st017/",
+                "fr": "https://gd-yien.com/fr/products/st017/",
+                "es": "https://gd-yien.com/es/products/st017/"
+            }
+        },
+        {
+            "mould_id": "ST018",
+            "representative_sku": "ST018",
+            "series": "ST",
+            "collection": "Core Proprietary Series",
+            "silhouette": "Square / Rectangular",
+            "exterior_wall": "Micro-textured / dimpled or smooth exterior wall, smooth inner bowl",
+            "dimensions_mm": {
+                "length": 380,
+                "width": 380,
+                "height": 170
+            },
+            "waste_hole_mm": 45,
+            "overflow": false,
+            "tap_hole": false,
+            "recommended_vanity_cm": "60–100 cm / Twin 120+",
+            "export_carton": {
+                "cm": {
+                    "L": 44,
+                    "W": 44,
+                    "H": 23
+                },
+                "cbm_per_pc": 0.04449999999999999789057625321220257319509983062744140625,
+                "est_gross_weight_kg": 11.199999999999999289457264239899814128875732421875,
+                "factory_verified_benchmark": false,
+                "est_pcs_per_20gp": 629,
+                "est_pcs_per_40hq": 1528
+            },
+            "names": {
+                "en": "Deep Rounded-Square Vessel",
+                "ar": "حوض مربع عميق 170 مم ST018",
+                "de": "Tiefes abgerundetes Quadrat-Aufsatzbecken 170 mm ST018",
+                "fr": "Vasque carrée profonde 170 mm coins arrondis ST018",
+                "es": "Lavabo cuadrado profundo 170 mm esquinas suaves ST018"
+            },
+            "spec_sheet_pdf_en_ar": "https://gd-yien.com/spec-sheet/st018/",
+            "images": {
+                "white_studio": "https://gd-yien.com/wp-content/plugins/yien-finish-studio/data/m/ST018.webp",
+                "luxury_bathroom_scene": null
+            },
+            "urls": {
+                "en": "https://gd-yien.com/product/st018-artificial-stone-basin/",
+                "ar": "https://gd-yien.com/ar/products/st018/",
+                "de": "https://gd-yien.com/de/products/st018/",
+                "fr": "https://gd-yien.com/fr/products/st018/",
+                "es": "https://gd-yien.com/es/products/st018/"
+            }
+        }
+    ]
+}
