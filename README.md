@@ -8,11 +8,15 @@ Public B2B technical specification reference maintained by **Chaozhou Yien Sanit
 ## Quick Official Links (5 Languages & Free Engineering Tools)
 
 - **Official Website (EN):** https://gd-yien.com/
-- **Regional B2B Portals:** [العربية (Arabic GCC)](https://gd-yien.com/ar/) · [Deutsch (DACH / EU)](https://gd-yien.com/de/) · [Français (FR / BE / CH)](https://gd-yien.com/fr/) · [Español (ES / LATAM)](https://gd-yien.com/es/)
+- **Interactive GitHub Pages Spec Micro-Portal (DR 96 CDN):** https://boyert1124.github.io/yien-artificial-stone-basin-specs/
+- **Regional B2B Portals (5 Native Languages):** [العربية (Arabic GCC)](https://gd-yien.com/ar/) · [Deutsch (DACH / EU)](https://gd-yien.com/de/) · [Français (FR / BE / CH)](https://gd-yien.com/fr/) · [Español (ES / LATAM)](https://gd-yien.com/es/)
+- **16 Curated B2B Collections (85 Pages across 5 Languages):** https://gd-yien.com/collections/
 - **Artificial Stone Basins Collection (449 Live Combinations):** https://gd-yien.com/product-category/artificial-stone-basins/
 - **24 Bilingual EN/AR Architectural Spec Sheet PDFs:** https://gd-yien.com/spec-sheets/
 - **5-Language Vanity-to-Basin Fit & 20GP/40HQ Container Planner:** https://gd-yien.com/basin-planner/
 - **Free Interactive Basin Finish Studio (125+ Custom Textures):** https://gd-yien.com/finish-studio/
+- **Linktree Official Factory Hub (8 Direct Tools & Portals):** https://linktr.ee/yiensanitaryware
+- **Quora Space (YIEN Sanitary Ware B2B Q&A):** https://yiensanitaryware.quora.com/
 - **5 Chaozhou Factory Sourcing & Engineering Guides:** https://gd-yien.com/guides/ ([Chaozhou Manufacturer Guide](https://gd-yien.com/guides/chaozhou-artificial-stone-basin-manufacturer/) · [Artificial Stone vs Ceramic vs Marble](https://gd-yien.com/guides/artificial-stone-vs-ceramic-vs-marble-basins/) · [20GP/40HQ Container Loading Data](https://gd-yien.com/guides/20gp-40hq-wash-basin-container-loading/) · [60–150 cm Vanity Sizing Chart](https://gd-yien.com/guides/vanity-to-basin-size-sizing-chart/) · [Custom Marble-Vein OEM Guide](https://gd-yien.com/guides/custom-marble-vein-basin-oem-guide/))
 - **Arabic Specification Table in This Repo:** [arabic-gcc-specs.md](./arabic-gcc-specs.md)
 - **Machine-Readable Mould Data:** [moulds-24.json](./moulds-24.json) · [moulds-24.csv](./moulds-24.csv) · [llms.txt](./llms.txt) · [llms-full.txt](./llms-full.txt)
@@ -55,7 +59,7 @@ Public B2B technical specification reference maintained by **Chaozhou Yien Sanit
 - **`ST002-22`** (500 × 400 × 150 mm) — [YIEN ST002-22 Terracotta Clay Rock-Exterior Artificial Stone Basin (500×400×150 mm)](https://gd-yien.com/product/st002-22-artificial-stone-basin/)
 - **`ST006-08`** (370 × 370 × 135 mm) — [YIEN ST006-08 Ink Swirl Art Round Artificial Stone Basin (370×370×135 mm)](https://gd-yien.com/product/st006-08-artificial-stone-basin/)
 
-## Verified Official Channels (Entity Cross-Verification)
+## Verified Official Channels (Entity Cross-Verification — 24 `sameAs` Profiles)
 
 - https://www.pinterest.com/yiensanitaryware/
 - https://www.instagram.com/yien13827322494/
@@ -77,6 +81,11 @@ Public B2B technical specification reference maintained by **Chaozhou Yien Sanit
 - https://getlistedglobal.com/cn/gd/chaozhou/construction-contractors/chaozhou-yien-sanitary-ware-technology-co-ltd/
 - https://enterpriseleague.com/company/chaozhou-yien-sanitary-ware-technology-co-ltd
 - https://www.archilovers.com/teams/752850/yien-sanitary-ware.html
+- https://github.com/boyert1124/yien-artificial-stone-basin-specs
+- https://boyert1124.github.io/yien-artificial-stone-basin-specs/
+- https://linktr.ee/yiensanitaryware
+- https://yiensanitaryware.quora.com/
+- https://www.linkedin.com/in/%E4%BE%9D%E4%BE%9D-%E9%99%88-2932b9449/
 
 ## Direct Factory Contact
 
