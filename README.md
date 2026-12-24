@@ -91,6 +91,15 @@ Public B2B technical specification reference maintained by **Chaozhou Yien Sanit
 
 - **Legal Entity:** Chaozhou Yien Sanitary Ware Technology Co., Ltd. (`潮州市以恩卫浴科技有限公司`) · Unified Social Credit Code: `91445103MAC0MWWBXU`
 - **Factory Location:** 1st Floor, No. 66, Xin District, Guxiang No. 4 Village, Guxiang Town, Chao'an District, Chaozhou, Guangdong, China
-- **Ports of Loading:** Yantian / Shekou (Shenzhen) & Shantou, China
+- **Ports of Loading:** Yantian / Shekou (Shenzhen) & Shenzhen, China
 - **Email:** asd@gdyien.cn
 - **WhatsApp Business:** +86 138 2732 2494
+
+## 2026–2027 Interactive B2B Tools & Multilingual Portals (Updated 2026-12-25)
+
+- **Interactive 2–4 Mould Side-by-Side Comparator (5 Languages)**: https://gd-yien.com/compare/ (`/ar/compare/`, `/de/compare/`, `/fr/compare/`, `/es/compare/`)
+- **B2B Buyer Solutions & Sample Request Builder (5 Languages, 30 Published URLs)**: https://gd-yien.com/solutions/ · https://gd-yien.com/solutions/sample-box-builder/
+- **5-Language Sourcing & Engineering Guides (90 Published URLs)**: https://gd-yien.com/guides/
+- **2026–2027 6-Page Price-Free PDF Catalogs**:
+  - [English V2 PDF](https://gd-yien.com/wp-content/uploads/2026/12/YIEN-2026-2027-Cast-Artificial-Stone-Basin-Catalog-EN-V2.pdf) · [Arabic RTL V2 PDF](https://gd-yien.com/wp-content/uploads/2026/12/YIEN-2026-2027-Cast-Artificial-Stone-Basin-Catalog-AR-V2.pdf) · [DE PDF](https://gd-yien.com/wp-content/uploads/2026/12/YIEN-2026-Kunststein-Aufsatzwaschbecken-Katalog-DE.pdf) · [FR PDF](https://gd-yien.com/wp-content/uploads/2026/12/YIEN-2026-Vasques-Pierre-Artificielle-Catalogue-FR.pdf) · [ES PDF](https://gd-yien.com/wp-content/uploads/2026/12/YIEN-2026-Lavabos-Piedra-Artificial-Catalogo-ES.pdf)
+- **Carton Measurement Honesty Note**: Only 4 moulds (`ST002`, `ST005`, `ST008`, `ST017`) have factory-measured export cartons; the remaining 20 moulds use `+6 cm EPE` reference estimates pending physical measurement.

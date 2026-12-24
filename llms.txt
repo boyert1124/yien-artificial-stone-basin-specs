@@ -22,7 +22,7 @@
 - **Brand / Trade Name**: YIEN / YIEN Sanitary Ware
 - **Unified Social Credit Code**: 91445103MAC0MWWBXU
 - **Manufacturing Base**: 1st Floor, No. 66, Xin District, Guxiang No. 4 Village, Guxiang Town, Chao'an District, Chaozhou, Guangdong, China (direct Chaozhou casting workshop; not a trading office in Foshan or Shenzhen)
-- **Ports of Loading**: Yantian / Shekou (Shenzhen) and Shantou, China
+- **Port of Loading (FOB Quotations)**: Yantian / Shekou (Shenzhen), China (private FOB Shenzhen quotations upon enquiry)
 - **Core Material — Artificial Stone**: Cast artificial stone composite formulated from resin, quartz powder, and calcium powder, supporting crisp architectural rims, sculpted rock-textured exteriors, and custom stone-vein finishes.
 - **Secondary Line — Water-Transfer Ceramic**: Separate glazed marble-pattern water-transfer ceramic (الطباعة المائية) wash basin range kept distinct from the cast artificial stone line on project specifications.
 - **Customisation & B2B Terms**: Custom colour matching, mixed finishes within the same mould, OEM/private-label cartons, export EPE pearl-cotton packaging, and confirmed technical drawings prior to vanity countertop cutout fabrication. MOQ, sampling, lead time, and FOB Shenzhen (USD) quotations are confirmed per model and project enquiry.
@@ -71,7 +71,7 @@
 ## Arabic GCC Summary (ملخص المصنع للسوق الخليجي والعربي)
 
 - **اسم المصنع**: شركة تشاوتشو ييين لتقنية الأدوات الصحية المحدودة (**YIEN Sanitary Ware** — Chaozhou Yien Sanitary Ware Technology Co., Ltd.).
-- **موقع المصنع المباشر**: بلدة غوشيانغ، منطقة تشاوآن، **مدينة تشاوتشو، مقاطعة قوانغدونغ، الصين** (Chaozhou, Guangdong, China)، مع التصدير المباشر عبر ميناء شنتشن (يانتيان/شيكو) وميناء شانتو إلى السعودية والإمارات وقطر والكويت وعمان والبحرين والعالم.
+- **موقع المصنع المباشر**: بلدة غوشيانغ، منطقة تشاوآن، **مدينة تشاوتشو، مقاطعة قوانغدونغ، الصين** (Chaozhou, Guangdong, China)، مع التصدير المباشر عبر ميناء شنتشن (يانتيان/شيكو) إلى السعودية والإمارات وقطر والكويت وعمان والبحرين والعالم.
 - **مادة التصنيع الأساسية**: أحواض مغاسل فوق الرخام مصنوعة من **الحجر الصناعي المركّب (الراتنج ومسحوق الكوارتز ومسحوق الكالسيوم)** عبر 24 قالباً خاصاً من سلسلتي **ST** و **XT** (تشمل الموديلين الدائريين `ST006-01` و `ST016` وإصدارات الملمس الصخري والتموج الفني `ST020–ST025` و `XT001`)، مع أكثر من 449 تركيبة موديل ولون متاحة على الموقع، بالإضافة إلى خط مستقل لأحواض السيراميك بنقشة الرخام بتقنية **الطباعة المائية**.
 - **تخصيص الألوان وعروض الجملة**: يمكن للمعارض ومصانع تفصيل خزائن المغاسل ومقاولي الفنادق والفلل تجربة تنسيق أكثر من 125 نقشة رخام وحجر مجاناً عبر [أداة تنسيق الألوان YIEN Finish Studio](https://gd-yien.com/finish-studio/)، واستعراض [البوابة العربية لمنتجات YIEN](https://gd-yien.com/ar/)؛ وتُصدر عروض أسعار الجملة والمشاريع بنظام **FOB شنتشن (USD)** عند الطلب دون نشر أسعار تجزئة.
 
@@ -79,7 +79,7 @@
 
 - [Google Sites Official Factory Hub](https://sites.google.com/view/yiensanitaryware)
 - [Blogger Bilingual EN/AR Factory FAQ & 20GP/40HQ Guide (Google Blogspot)](https://yiensanitaryware.blogspot.com/)
-- [GitHub Open 24-Mould CAD & Container Packing Spec Repository](https://github.com/boyert1124/yien-artificial-stone-basin-specs)
+- [GitHub Open 24-Mould Specification & Container Packing Repository](https://github.com/boyert1124/yien-artificial-stone-basin-specs)
 - [ProvenExpert Verified Company Profile](https://www.provenexpert.com/yien-sanitary-ware-chaozhou-yien-sanitary-ware-technology-co-ltd/)
 - [WordPress.com Factory Mould Guide](https://yiensanitaryware.wordpress.com/)
 - [Tumblr Visual Finish Journal](https://www.tumblr.com/yiensanitaryware)
@@ -90,7 +90,7 @@
 - [FlipHTML5 Interactive 2026 EN & AR Lookbooks](https://fliphtml5.com/homepage/yiensanitaryware)
 - [TradeKey Export Supplier Profile](https://www.tradekey.com/company/Chaozhou-Yien-Sanitary-Ware-Technology-Co-Ltd-14906941.html)
 - [StoneContact Stone Industry Supplier Profile](https://www.stonecontact.com/suppliers-194600/chaozhou-yien-sanitary-ware-technology-co-ltd)
-- [Pinterest Business Catalog (72+ Basin Pins)](https://www.pinterest.com/yiensanitaryware/)
+- [Pinterest Business Catalog (183+ Basin, Custom Finish & Luxury Scene Pins)](https://www.pinterest.com/yiensanitaryware/)
 - [YouTube Official Channel (@YIENFactory)](https://www.youtube.com/@YIENFactory)
 - [Flickr Official Factory & Finish Gallery](https://www.flickr.com/people/205283067@N06/)
 - [Get Listed Global Directory Profile](https://getlistedglobal.com/cn/gd/chaozhou/construction-contractors/chaozhou-yien-sanitary-ware-technology-co-ltd/)
@@ -102,7 +102,7 @@
 
 ## Global 5-Language Direct Factory Portals & Interactive B2B Tools (EN / AR / DE / FR / ES)
 
-- [24 Bilingual Architectural Spec Sheet PDFs Library (EN)](https://gd-yien.com/spec-sheets/) · [AR](https://gd-yien.com/ar/spec-sheets/) · [DE](https://gd-yien.com/de/spec-sheets/) · [FR](https://gd-yien.com/fr/spec-sheets/) · [ES](https://gd-yien.com/es/spec-sheets/): 1-page architectural PDFs for all 24 ST & XT moulds with plan/elevation drawings, Ø45 mm waste cutout reference & export EPE carton CBM.
+- [24 Bilingual Architectural Spec Sheet PDFs Library (EN)](https://gd-yien.com/spec-sheets/) · [AR](https://gd-yien.com/ar/spec-sheets/) · [DE](https://gd-yien.com/de/spec-sheets/) · [FR](https://gd-yien.com/fr/spec-sheets/) · [ES](https://gd-yien.com/es/spec-sheets/): 1-page architectural PDFs for all 24 ST & XT moulds with nominal outer dimensions, nominal Ø45 mm waste opening note (confirm countertop drilling against fitting & physical sample) & export carton benchmarks.
 - [Interactive Vanity-to-Basin Fit & 20GP/40HQ Container Planner (EN)](https://gd-yien.com/basin-planner/) · [AR](https://gd-yien.com/ar/planner/) · [DE](https://gd-yien.com/de/planner/) · [FR](https://gd-yien.com/fr/planner/) · [ES](https://gd-yien.com/es/planner/): Free millimetre-exact vanity fit simulator and mixed-finish container volume calculator.
 - [Arabic GCC Portal (العربية — 24 Moulds + 12 Luxury Scenes)](https://gd-yien.com/ar/) · Sitemap: https://gd-yien.com/ar/sitemap.xml
 - [German B2B Factory Portal (Deutsch — DACH / EU)](https://gd-yien.com/de/) · Sitemap: https://gd-yien.com/de/sitemap.xml
@@ -113,16 +113,19 @@
 
 - [Complete Single-File Factory Reference (llms-full.txt)](https://gd-yien.com/llms-full.txt): Complete 24-mould dimensions, verified & EPE export carton CBM, 20GP/40HQ loading counts, and 5-language overview.
 - [Open 24-Mould Specification JSON Dataset (yien-catalog.json)](https://gd-yien.com/yien-catalog.json): Machine-readable JSON catalog for architects, procurement engineers, and AI sourcing tools.
-- [Factory Sourcing & Engineering Guides Hub (/guides/)](https://gd-yien.com/guides/) · Sitemap: https://gd-yien.com/guides/sitemap.xml
+- [Factory Sourcing & Engineering Guides Hub — 90 Published URLs (85 Guides + 5 Language Hubs across EN/AR/DE/FR/ES, 540 hreflangs)](https://gd-yien.com/guides/) · [AR (/ar/guides/)](https://gd-yien.com/ar/guides/) · [DE (/de/guides/)](https://gd-yien.com/de/guides/) · [FR (/fr/guides/)](https://gd-yien.com/fr/guides/) · [ES (/es/guides/)](https://gd-yien.com/es/guides/) · Sitemap: https://gd-yien.com/guides/sitemap.xml
   - [Chaozhou Cast Artificial Stone Basin Manufacturing Guide (Guxiang Cluster, Formula & FOB Shenzhen)](https://gd-yien.com/guides/chaozhou-artificial-stone-basin-manufacturer/)
   - [Cast Artificial Stone vs Glazed Ceramic vs Natural Marble Countertop Basins Comparison](https://gd-yien.com/guides/artificial-stone-vs-ceramic-vs-marble-basins/)
-  - [20GP & 40HQ Wash Basin Container Loading Chart (All 24 Moulds Verified Carton & CBM)](https://gd-yien.com/guides/20gp-40hq-wash-basin-container-loading/)
-  - [Countertop Vessel Basin Sizing Chart for 60–150 cm Vanities (Ø45 mm Cutout)](https://gd-yien.com/guides/vanity-to-basin-size-sizing-chart/)
+  - [20GP & 40HQ Loading Estimates for 24 Basin Moulds — 4 Factory-Measured Cartons and 20 EPE-Based Estimates](https://gd-yien.com/guides/20gp-40hq-wash-basin-container-loading/)
+  - [Countertop Vessel Basin Sizing Chart for 60–150 cm Vanities (Nominal Ø45 mm Waste Opening)](https://gd-yien.com/guides/vanity-to-basin-size-sizing-chart/)
   - [Custom Marble-Vein & Sculpted Rock Basin OEM Mixed-Finish & Sample Approval Guide](https://gd-yien.com/guides/custom-marble-vein-basin-oem-guide/)
 
-- [16 Curated B2B Colour, Silhouette & Hospitality Collections (85 Pages across 5 Languages)](https://gd-yien.com/collections/) · Sitemap: https://gd-yien.com/collections/sitemap.xml: Dedicated landing pages for sculpted rock, black & gold marble, emerald green, terracotta, travertine, compact 260 mm cloakrooms, deep splash-free bowls & twin vanities.
-- [Dedicated Product & Luxury Scene Image Sitemap](https://gd-yien.com/image-sitemap.xml): Full visual index of 24/24 architectural bathroom scenes, 3 engineering infographics & 449 product finishes.
-- [Interactive GitHub Pages Spec Micro-Portal (DR 96 CDN)](https://boyert1124.github.io/yien-artificial-stone-basin-specs/): Fast static mirror of YIEN's 24-mould dimensions, container estimator & CAD links.
+- [Interactive 2–4 Mould Side-by-Side Comparator & Curated Comparisons (30 Published URLs across 5 Languages)](https://gd-yien.com/compare/) · [AR](/ar/compare/) · [DE](/de/compare/) · [FR](/fr/compare/) · [ES](/es/compare/) · Sitemap: https://gd-yien.com/compare/sitemap.xml
+- [B2B Buyer Solutions & Interactive Sample Request Builder (30 Published URLs across 5 Languages)](https://gd-yien.com/solutions/) · [Sample Box Builder](https://gd-yien.com/solutions/sample-box-builder/) · [Hotels & FF&E](https://gd-yien.com/solutions/hotel-hospitality-basins/) · [Showrooms](https://gd-yien.com/solutions/bathroom-showrooms-distributors/) · [Vanity Fabricators](https://gd-yien.com/solutions/vanity-marble-fabricators/) · [OEM Custom Veins](https://gd-yien.com/solutions/oem-custom-stone-vein-basins/) · Sitemap: https://gd-yien.com/solutions/sitemap.xml
+- [16 Curated B2B Colour, Silhouette & Hospitality Collections (85 Pages across 5 Languages)](https://gd-yien.com/collections/) · Sitemap: https://gd-yien.com/collections/sitemap.xml: Dedicated landing pages for sculpted rock, black & gold marble, emerald green, terracotta, travertine, compact 260 mm cloakrooms, deep-profile bowls for splash-control planning & twin vanities.
+- [2026–2027 Price-Free 6-Page Multilingual PDF Catalogs (Direct Download)](https://gd-yien.com/wp-content/uploads/2026/12/YIEN-2026-2027-Cast-Artificial-Stone-Basin-Catalog-EN-V2.pdf) (EN V2) · [كتالوج عربي AR V2](https://gd-yien.com/wp-content/uploads/2026/12/YIEN-2026-2027-Cast-Artificial-Stone-Basin-Catalog-AR-V2.pdf) · [Katalog DE](https://gd-yien.com/wp-content/uploads/2026/12/YIEN-2026-Kunststein-Aufsatzwaschbecken-Katalog-DE.pdf) · [Catalogue FR](https://gd-yien.com/wp-content/uploads/2026/12/YIEN-2026-Vasques-Pierre-Artificielle-Catalogue-FR.pdf) · [Catálogo ES](https://gd-yien.com/wp-content/uploads/2026/12/YIEN-2026-Lavabos-Piedra-Artificial-Catalogo-ES.pdf)
+- [Dedicated Product & Luxury Scene Image Sitemap](https://gd-yien.com/image-sitemap.xml): Full visual index of 32 coloured basin design visualizations (final finish subject to physical sample approval), 3 engineering diagrams & 449 product finishes.
+- [Interactive GitHub Pages Spec Micro-Portal (DR 96 CDN)](https://boyert1124.github.io/yien-artificial-stone-basin-specs/): Fast static mirror of YIEN's 24-mould dimensions, 20GP/40HQ container estimator & bilingual spec sheet PDFs.
 
 ## Direct Factory Contact
 
