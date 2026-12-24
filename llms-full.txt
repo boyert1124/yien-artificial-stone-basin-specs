@@ -15,10 +15,19 @@
 - German DACH/EU Sitemap (29 URLs): https://gd-yien.com/de/sitemap.xml
 - French FR/BE/CH Sitemap (29 URLs): https://gd-yien.com/fr/sitemap.xml
 - Spanish ES/LATAM Sitemap (29 URLs): https://gd-yien.com/es/sitemap.xml
-- B2B Sourcing Guides Sitemap: https://gd-yien.com/guides/sitemap.xml
+- B2B Sourcing & Decision Guides Sitemap (90 Published URLs: 17 Guides × 5 Languages EN/AR/DE/FR/ES = 85 guides + 5 index hubs): https://gd-yien.com/guides/sitemap.xml
+- Curated B2B Collections Sitemap: https://gd-yien.com/collections/sitemap.xml
+- Application & Project Solutions Sitemap: https://gd-yien.com/solutions/sitemap.xml
+- Image Sitemap (24 Luxury Scenes + Infographics + Live ST/XT SKUs): https://gd-yien.com/image-sitemap.xml
 
-## 2. Interactive B2B Engineering Tools (Free, No Login Required)
+## 2. Interactive B2B Engineering Tools & Project Portals (Free, No Login Required)
 
+- 5-Language Side-by-Side Basin Mould Comparator (2–4 Moulds, Unified 115/65/60-80 mm Clearance Rules):
+  - EN: https://gd-yien.com/compare/
+  - AR (RTL): https://gd-yien.com/ar/compare/
+  - DE: https://gd-yien.com/de/compare/
+  - FR: https://gd-yien.com/fr/compare/
+  - ES: https://gd-yien.com/es/compare/
 - 5-Language Vanity-to-Basin Fit & 20GP/40HQ Container Planner:
   - EN: https://gd-yien.com/basin-planner/
   - AR (RTL): https://gd-yien.com/ar/planner/
@@ -28,44 +37,79 @@
 - 125+ Custom Stone & Marble Finish Studio (5-language UI switcher): https://gd-yien.com/finish-studio/
 - 24 Bilingual EN/AR Architectural Spec Sheet PDFs Library:
   - EN: https://gd-yien.com/spec-sheets/ | AR: https://gd-yien.com/ar/spec-sheets/ | DE: https://gd-yien.com/de/spec-sheets/ | FR: https://gd-yien.com/fr/spec-sheets/ | ES: https://gd-yien.com/es/spec-sheets/
+- 5-Language 2026–2027 V2 Product Catalog PDFs (SSOT v2.0.1 Verified, 6 Pages Each):
+  - EN V2: https://gd-yien.com/wp-content/uploads/2026/12/YIEN-2026-2027-Cast-Artificial-Stone-Basin-Catalog-EN-V2.pdf
+  - AR V2: https://gd-yien.com/wp-content/uploads/2026/12/YIEN-2026-2027-Cast-Artificial-Stone-Basin-Catalog-AR-V2.pdf
+  - DE V2: https://gd-yien.com/wp-content/uploads/2026/12/YIEN-2026-2027-Kunststein-Aufsatzwaschbecken-Katalog-DE-V2.pdf
+  - FR V2: https://gd-yien.com/wp-content/uploads/2026/12/YIEN-2026-2027-Vasques-Pierre-Artificielle-Catalogue-FR-V2.pdf
+  - ES V2: https://gd-yien.com/wp-content/uploads/2026/12/YIEN-2026-2027-Lavabos-Piedra-Artificial-Catalogo-ES-V2.pdf
+- V2 Engineering Infographics (SSOT v2.0.1, 2000×1200 px):
+  - Vanity Sizing & Clearance Guide V2: https://gd-yien.com/wp-content/uploads/2026/12/YIEN-Infographic-Vanity-Basin-Sizing-V2-20261225.png
+  - 20GP & 40HQ Container Loading Reference V2: https://gd-yien.com/wp-content/uploads/2026/12/YIEN-Infographic-20GP-40HQ-Container-Loading-V2-20261225.png
+  - Material Comparison Matrix V2: https://gd-yien.com/wp-content/uploads/2026/12/YIEN-Infographic-Material-Comparison-V2-20261225.png
+- Unified Engineering Clearance Standard (SSOT v2.0.1): Side margin = (Vanity Width − Basin Length) ÷ 2 (<60 mm Tight · 60–79 mm Workable · ≥80 mm Comfortable); Rear deck-mounted faucet requires ≥115 mm front+back remaining depth (≥85 mm rear + ≥30 mm front); Wall-mounted or side-mounted faucet requires ≥65 mm front+back remaining depth; Ergonomic finished rim height = 840–880 mm.
+- 16 Curated B2B Collections Hub: https://gd-yien.com/collections/
+- Application & Project Solutions Hub (Hospitality, Villas, Cloakrooms & Showrooms): https://gd-yien.com/solutions/
+- Direct Factory Enquiry & Private FOB Shenzhen (USD) Quote Form: https://gd-yien.com/contact-us/
 
-## 3. Authoritative B2B Sourcing & Engineering Guides (First-Hand Chaozhou Factory Data)
+## 3. Authoritative B2B Sourcing & Decision Guides (90 Published URLs: 17 Guides × 5 Languages: EN/AR/DE/FR/ES = 85 guides + 5 index hubs)
 
-- Guides Hub: https://gd-yien.com/guides/
-- Chaozhou Cast Artificial Stone Basin Manufacturing Guide (Guxiang Cluster, Formula, MOQ & Export): https://gd-yien.com/guides/chaozhou-artificial-stone-basin-manufacturer/
+### 3.1 Core Multilingual Factory Engineering Guides (5 Guides × 5 Languages EN/AR/DE/FR/ES = 25 Guide URLs + 5 Language Hubs)
+
+- Multilingual Guides Hubs (5 URLs): EN https://gd-yien.com/guides/ | AR https://gd-yien.com/ar/guides/ | DE https://gd-yien.com/de/guides/ | FR https://gd-yien.com/fr/guides/ | ES https://gd-yien.com/es/guides/
+- Chaozhou Cast Artificial Stone Basin Manufacturing Guide (Guxiang Cluster, Formula, Mixed-Finish Supply & FOB Shenzhen Export): https://gd-yien.com/guides/chaozhou-artificial-stone-basin-manufacturer/
 - Cast Artificial Stone vs Glazed Ceramic vs Natural Marble Countertop Basins (B2B Comparison): https://gd-yien.com/guides/artificial-stone-vs-ceramic-vs-marble-basins/
-- 20GP & 40HQ Container Loading Guide (Complete 24-Mould Carton & CBM Chart): https://gd-yien.com/guides/20gp-40hq-wash-basin-container-loading/
-- Vanity-to-Basin Sizing Chart (60/80/90/100/120 cm Cabinets & Ø45 mm Cutout): https://gd-yien.com/guides/vanity-to-basin-size-sizing-chart/
+- 20GP & 40HQ Container Loading Guide (4 Factory-Measured Cartons and 20 EPE-Based Estimates across 24 Moulds): https://gd-yien.com/guides/20gp-40hq-wash-basin-container-loading/
+- Vanity-to-Basin Sizing Chart (60/80/90/100/120 cm Cabinets & Nominal Ø45 mm Waste Opening): https://gd-yien.com/guides/vanity-to-basin-size-sizing-chart/
 - Custom Marble-Vein & Sculpted Rock OEM Mixed-Finish & Sample Approval Guide: https://gd-yien.com/guides/custom-marble-vein-basin-oem-guide/
 
-## 4. Complete 24 Proprietary ST & XT Moulds Specification & Export Packing Matrix
+### 3.2 Multilingual B2B Decision, Sizing & Procurement Comparison Guides (12 Guides × 5 Languages EN/AR/DE/FR/ES = 60 Guide URLs)
+
+> Every decision guide slug below is published natively in all 5 languages: EN (`/guides/{slug}/`), AR (`/ar/guides/{slug}/`), DE (`/de/guides/{slug}/`), FR (`/fr/guides/{slug}/`), and ES (`/es/guides/{slug}/`).
+
+- Best Cast Artificial Stone Basin for 60 cm (24-Inch) Vanities (7-Model ST006-01/ST008-01/ST012-1/ST014-1/ST016/ST021/ST022 Comparison): https://gd-yien.com/guides/best-artificial-stone-basin-for-60cm-vanity/
+- Chaozhou Guxiang Casting Factory vs Foshan Showroom Trader Verification Checklist: https://gd-yien.com/guides/chaozhou-vs-foshan-artificial-stone-basin-sourcing/
+- Deep-Profile Vessel Basins for Splash-Control Planning (120–180 mm Bowl Height, Spout Strike Zone & ST005-01/ST016/ST017/ST018): https://gd-yien.com/guides/countertop-basin-splash-prevention-depth-faucet-guide/
+- Cast Artificial Stone vs Acrylic Solid Surface vs Glazed Ceramic for 4–5 Star Hotels: https://gd-yien.com/guides/cast-artificial-stone-vs-solid-surface-vs-ceramic-hotels/
+- Double Vanity Twin Countertop Basin Spacing Guide (120–180 cm Centerlines & Paired Models): https://gd-yien.com/guides/double-vanity-twin-countertop-basin-spacing-guide/
+- Narrow 260–320 mm Cloakroom & Powder Room Stone Basins (ST014-1 / ST021 / ST013-1): https://gd-yien.com/guides/narrow-260mm-cloakroom-powder-room-stone-basins/
+- Export EPE Foam Packaging, Drop Protection & 4 Factory-Measured Carton CBM Benchmarks: https://gd-yien.com/guides/export-epe-packaging-drop-protection-stone-basins/
+- Batch-to-Batch Colour Consistency & Sealed Golden Sample QC Protocol for Marble-Vein Basins: https://gd-yien.com/guides/custom-marble-vein-colour-consistency-qc-sampling/
+- FOB Shenzhen (Yantian/Shekou) vs EXW Chaozhou Wash Basin Import Cost Structure & Document Checklist: https://gd-yien.com/guides/fob-shenzhen-vs-exw-wash-basin-import-checklist/
+- Sculpted Rock-Exterior & Matte/Gloss Artificial Stone Basin Cleaning & Hard-Water Hotel Maintenance SOP: https://gd-yien.com/guides/sculpted-rock-exterior-stone-basin-cleaning-maintenance/
+- OEM & Private-Label Wash Basin Carton Artwork, ERP SKU Mapping & Mixed-Finish Scheduling Guide: https://gd-yien.com/guides/oem-private-label-wash-basin-carton-branding-guide/
+- Matte vs Gloss Custom Stone-Vein Countertop Basins: Lighting Reflection, Countertop Coordination & Finish Studio Selection: https://gd-yien.com/guides/matte-vs-gloss-custom-stone-basins-hospitality-design/
+
+## 4. 20GP & 40HQ Loading Estimates for 24 Basin Moulds — 4 Factory-Measured Cartons and 20 EPE-Based Estimates
+
+> Packaging & Loading Basis: ST002, ST005, ST008, and ST017 use factory-measured export cartons; the remaining 20 moulds use a +6 cm EPE-based estimate confirmed prior to booking. 20GP (~28 CBM) and 40HQ (~68 CBM) quantities are theoretical volume estimates subject to final stacking plan, palletization, and confirmed packing list. Trial quantities and mixed-finish arrangements are confirmed individually for each model and project.
 
 | Mould | Rep. SKU | Dimensions (L×W×H mm) | Shape | Vanity Fit | Carton (cm) | CBM/pc | Est. 20GP | Est. 40HQ | Carton Basis | Bilingual Spec Sheet PDF |
 | :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: | ---: | :--- | :--- |
-| ST020 | ST020 | 560 × 360 × 150 | Oval/Sculpted | 80–120 cm | 62×42×21 | 0.0547 | ~511 pcs | ~1243 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st020/ |
-| ST021 | ST021 | 440 × 270 × 140 | Oval/Sculpted | 60–90 cm | 50×33×20 | 0.0330 | ~848 pcs | ~2060 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st021/ |
-| ST022 | ST022 | 390 × 390 × 160 | Square/Rect | 60–100 cm / Twin 120+ | 45×45×22 | 0.0446 | ~627 pcs | ~1524 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st022/ |
-| ST023 | ST023 | 520 × 400 × 120 | Oval/Sculpted | 80–120 cm | 58×46×18 | 0.0480 | ~583 pcs | ~1416 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st023/ |
-| ST024 | ST024 | 510 × 360 × 120 | Square/Rect | 80–120 cm | 57×42×18 | 0.0431 | ~649 pcs | ~1577 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st024/ |
-| ST025 | ST025 | 670 × 400 × 120 | Oval/Sculpted | 100–150 cm | 73×46×18 | 0.0604 | ~463 pcs | ~1125 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st025/ |
-| XT001 | XT001 | 400 × 400 × 130 | Round | 70–100 cm / Twin 120+ | 46×46×19 | 0.0402 | ~696 pcs | ~1691 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/xt001/ |
-| ST016 | ST016 | 400 × 400 × 160 | Round | 60–100 cm / Twin 120+ | 46×46×22 | 0.0466 | ~600 pcs | ~1459 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st016/ |
-| ST003 | ST003-01 | 515 × 360 × 130 | Oval/Sculpted | 80–120 cm | 58×42×19 | 0.0463 | ~604 pcs | ~1468 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st003/ |
-| ST006 | ST006-01 | 370 × 370 × 135 | Round | 60–90 cm / Twin 120+ | 43×43×20 | 0.0370 | ~756 pcs | ~1837 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st006/ |
-| ST002 | ST002-01 | 500 × 400 × 150 | Oval/Sculpted | 80–120 cm | 53×42×21 | 0.0467 | ~599 pcs | ~1456 pcs | Factory Verified | https://gd-yien.com/spec-sheet/st002/ |
-| ST005 | ST005-01 | 620 × 370 × 175 | Oval/Sculpted | 90–140 cm | 68×41×24 | 0.0669 | ~418 pcs | ~1016 pcs | Factory Verified | https://gd-yien.com/spec-sheet/st005/ |
-| ST001 | ST001-01 | 520 × 365 × 130 | Square/Rect | 80–120 cm | 58×43×19 | 0.0474 | ~590 pcs | ~1434 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st001/ |
-| ST004 | ST004-01 | 550 × 340 × 120 | Oval/Sculpted | 80–120 cm | 61×40×18 | 0.0439 | ~637 pcs | ~1548 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st004/ |
-| ST007 | ST007-01 | 500 × 370 × 145 | Square/Rect | 80–120 cm | 56×43×21 | 0.0506 | ~553 pcs | ~1343 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st007/ |
-| ST008 | ST008-01 | 360 × 360 × 160 | Round | 60–90 cm / Twin 120+ | 44×44×22 | 0.0426 | ~657 pcs | ~1596 pcs | Factory Verified | https://gd-yien.com/spec-sheet/st008/ |
-| ST009 | ST009-01 | 490 × 380 × 125 | Oval/Sculpted | 80–110 cm | 55×44×19 | 0.0460 | ~608 pcs | ~1478 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st009/ |
-| ST010 | ST010-2 | 490 × 360 × 135 | Oval/Sculpted | 80–110 cm | 55×42×20 | 0.0462 | ~606 pcs | ~1471 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st010/ |
-| ST011 | ST011-01 | 490 × 360 × 130 | Oval/Sculpted | 80–110 cm | 55×42×19 | 0.0439 | ~637 pcs | ~1548 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st011/ |
-| ST012 | ST012-1 | 370 × 370 × 125 | Square/Rect | 60–90 cm / Twin 120+ | 43×43×19 | 0.0351 | ~797 pcs | ~1937 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st012/ |
-| ST013 | ST013-1 | 455 × 320 × 135 | Square/Rect | 70–100 cm | 52×38×20 | 0.0395 | ~708 pcs | ~1721 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st013/ |
-| ST014 | ST014-1 | 420 × 260 × 140 | Oval/Sculpted | 50–80 cm Cloakroom | 48×32×20 | 0.0307 | ~912 pcs | ~2214 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st014/ |
-| ST017 | ST017 | 510 × 380 × 180 | Oval/Sculpted | 80–120 cm | 57×44×24 | 0.0602 | ~465 pcs | ~1129 pcs | Factory Verified | https://gd-yien.com/spec-sheet/st017/ |
-| ST018 | ST018 | 380 × 380 × 170 | Square/Rect | 60–100 cm / Twin 120+ | 44×44×23 | 0.0445 | ~629 pcs | ~1528 pcs | Ref. EPE Est. | https://gd-yien.com/spec-sheet/st018/ |
+| ST020 | ST020 | 560 × 360 × 150 | Oval/Sculpted | 80–120 cm | 62×42×21 | 0.0547 | ~512 pcs | ~1243 pcs | EPE-Based Est. (+6 cm) | https://gd-yien.com/spec-sheet/st020/ |
+| ST021 | ST021 | 440 × 270 × 140 | Oval/Sculpted | 60–90 cm | 50×33×20 | 0.0330 | ~848 pcs | ~2060 pcs | EPE-Based Est. (+6 cm) | https://gd-yien.com/spec-sheet/st021/ |
+| ST022 | ST022 | 390 × 390 × 160 | Square/Rect | 60–100 cm / Twin 120+ | 45×45×22 | 0.0446 | ~628 pcs | ~1526 pcs | EPE-Based Est. (+6 cm) | https://gd-yien.com/spec-sheet/st022/ |
+| ST023 | ST023 | 520 × 400 × 120 | Oval/Sculpted | 80–120 cm | 58×46×18 | 0.0480 | ~583 pcs | ~1415 pcs | EPE-Based Est. (+6 cm) | https://gd-yien.com/spec-sheet/st023/ |
+| ST024 | ST024 | 510 × 360 × 120 | Square/Rect | 80–120 cm | 57×42×18 | 0.0431 | ~649 pcs | ~1578 pcs | EPE-Based Est. (+6 cm) | https://gd-yien.com/spec-sheet/st024/ |
+| ST025 | ST025 | 670 × 400 × 120 | Oval/Sculpted | 100–150 cm | 73×46×18 | 0.0604 | ~463 pcs | ~1125 pcs | EPE-Based Est. (+6 cm) | https://gd-yien.com/spec-sheet/st025/ |
+| XT001 | XT001 | 400 × 400 × 130 | Round | 70–100 cm / Twin 120+ | 46×46×19 | 0.0402 | ~696 pcs | ~1691 pcs | EPE-Based Est. (+6 cm) | https://gd-yien.com/spec-sheet/xt001/ |
+| ST016 | ST016 | 400 × 400 × 160 | Round | 60–100 cm / Twin 120+ | 46×46×22 | 0.0466 | ~601 pcs | ~1460 pcs | EPE-Based Est. (+6 cm) | https://gd-yien.com/spec-sheet/st016/ |
+| ST003 | ST003-01 | 515 × 360 × 130 | Oval/Sculpted | 80–120 cm | 58×42×19 | 0.0463 | ~604 pcs | ~1469 pcs | EPE-Based Est. (+6 cm) | https://gd-yien.com/spec-sheet/st003/ |
+| ST006 | ST006-01 | 370 × 370 × 135 | Round | 60–90 cm / Twin 120+ | 43×43×20 | 0.0370 | ~757 pcs | ~1838 pcs | EPE-Based Est. (+6 cm) | https://gd-yien.com/spec-sheet/st006/ |
+| ST002 | ST002-01 | 500 × 400 × 150 | Oval/Sculpted | 80–120 cm | 53×42×21 | 0.0467 | ~598 pcs | ~1454 pcs | Factory-Measured | https://gd-yien.com/spec-sheet/st002/ |
+| ST005 | ST005-01 | 620 × 370 × 175 | Oval/Sculpted | 90–140 cm | 68×41×24 | 0.0669 | ~418 pcs | ~1016 pcs | Factory-Measured | https://gd-yien.com/spec-sheet/st005/ |
+| ST001 | ST001-01 | 520 × 365 × 130 | Square/Rect | 80–120 cm | 58×43×19 | 0.0474 | ~590 pcs | ~1435 pcs | EPE-Based Est. (+6 cm) | https://gd-yien.com/spec-sheet/st001/ |
+| ST004 | ST004-01 | 550 × 340 × 120 | Oval/Sculpted | 80–120 cm | 61×40×18 | 0.0439 | ~637 pcs | ~1548 pcs | EPE-Based Est. (+6 cm) | https://gd-yien.com/spec-sheet/st004/ |
+| ST007 | ST007-01 | 500 × 370 × 145 | Square/Rect | 80–120 cm | 56×43×21 | 0.0506 | ~553 pcs | ~1344 pcs | EPE-Based Est. (+6 cm) | https://gd-yien.com/spec-sheet/st007/ |
+| ST008 | ST008-01 | 360 × 360 × 160 | Round | 60–90 cm / Twin 120+ | 44×44×22 | 0.0426 | ~657 pcs | ~1596 pcs | Factory-Measured | https://gd-yien.com/spec-sheet/st008/ |
+| ST009 | ST009-01 | 490 × 380 × 125 | Oval/Sculpted | 80–110 cm | 55×44×19 | 0.0460 | ~608 pcs | ~1478 pcs | EPE-Based Est. (+6 cm) | https://gd-yien.com/spec-sheet/st009/ |
+| ST010 | ST010-2 | 490 × 360 × 135 | Oval/Sculpted | 80–110 cm | 55×42×20 | 0.0462 | ~606 pcs | ~1471 pcs | EPE-Based Est. (+6 cm) | https://gd-yien.com/spec-sheet/st010/ |
+| ST011 | ST011-01 | 490 × 360 × 130 | Oval/Sculpted | 80–110 cm | 55×42×19 | 0.0439 | ~637 pcs | ~1549 pcs | EPE-Based Est. (+6 cm) | https://gd-yien.com/spec-sheet/st011/ |
+| ST012 | ST012-1 | 370 × 370 × 125 | Square/Rect | 60–90 cm / Twin 120+ | 43×43×19 | 0.0351 | ~797 pcs | ~1935 pcs | EPE-Based Est. (+6 cm) | https://gd-yien.com/spec-sheet/st012/ |
+| ST013 | ST013-1 | 455 × 320 × 135 | Square/Rect | 70–100 cm | 52×38×20 | 0.0395 | ~708 pcs | ~1720 pcs | EPE-Based Est. (+6 cm) | https://gd-yien.com/spec-sheet/st013/ |
+| ST014 | ST014-1 | 420 × 260 × 140 | Oval/Sculpted | 50–80 cm Cloakroom | 48×32×20 | 0.0307 | ~911 pcs | ~2213 pcs | EPE-Based Est. (+6 cm) | https://gd-yien.com/spec-sheet/st014/ |
+| ST017 | ST017 | 510 × 380 × 180 | Oval/Sculpted | 80–120 cm | 57×44×24 | 0.0602 | ~465 pcs | ~1129 pcs | Factory-Measured | https://gd-yien.com/spec-sheet/st017/ |
+| ST018 | ST018 | 380 × 380 × 170 | Square/Rect | 60–100 cm / Twin 120+ | 44×44×23 | 0.0445 | ~628 pcs | ~1527 pcs | EPE-Based Est. (+6 cm) | https://gd-yien.com/spec-sheet/st018/ |
 
 ## 5. Multilingual Summary (العربية · Deutsch · Français · Español)
 
