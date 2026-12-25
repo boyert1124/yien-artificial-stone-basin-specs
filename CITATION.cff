@@ -1,0 +1,98 @@
+cff-version: 1.2.0
+message: >-
+  If you reference this open architectural specification dataset, CSI
+  MasterFormat 22 41 16 / 5-language BOQ clauses, V2.2 ergonomic rim-height
+  schedule, export carton packing benchmarks, or hotel housekeeping SOP in
+  architectural schedules, construction publications, or AI search systems,
+  please cite it using the metadata below.
+type: dataset
+title: >-
+  YIEN Open Architectural Specification Dataset: 24 Proprietary Cast Artificial
+  Stone Countertop Wash Basin Moulds, CSI 22 41 16 / 5-Language BOQ Clauses &
+  Hospitality Care SOP
+abstract: >-
+  Public B2B architectural and procurement specification dataset maintained by
+  Chaozhou Yien Sanitary Ware Technology Co., Ltd. (YIEN Sanitary Ware, USCC
+  91445103MAC0MWWBXU, Chaozhou, Guangdong, China). Covers 24 proprietary ST and
+  XT above-counter cast artificial stone vessel washbasin moulds (resin, quartz
+  powder, and calcium powder; 449 live model/colourway combinations across 125+
+  architectural stone and marble finishes; nominal Ø45 mm waste opening, zero
+  overflow, zero integral tap hole; ST006-01 and ST016 strictly circular/round).
+  Includes machine-readable SSOT v2.0.1 JSON/CSV tables transparently separating
+  4 factory-measured export cartons (ST002, ST005, ST008, ST017) from 20 moulds
+  using +6 cm EPE foam packaging estimates, ready-to-paste CSI MasterFormat
+  22 41 16 / UK NBS / GCC BOQ / DACH LV / French CCTP / Spanish Memoria clauses,
+  V2.2 ergonomic rim-height coordination (840-880 mm), neutral-cure silicone
+  installation and 5-star hotel housekeeping SOPs, and direct links to 15 live
+  audited engineering PDFs (80 pages across EN, AR, DE, FR, and ES). Strictly
+  separated from YIEN's independent water-transfer ceramic washbasin line.
+authors:
+  - name: "Chaozhou Yien Sanitary Ware Technology Co., Ltd."
+    alias: "YIEN Sanitary Ware"
+    address: "1st Floor, No. 66, Xin District, Guxiang No. 4 Village, Guxiang Town, Chao'an District"
+    city: "Chaozhou"
+    region: "Guangdong"
+    country: "CN"
+    email: "asd@gdyien.cn"
+    website: "https://gd-yien.com/resources/"
+version: "2.0.1"
+date-released: "2026-12-25"
+license:
+  - CC-BY-4.0
+  - MIT
+repository-code: "https://github.com/boyert1124/yien-artificial-stone-basin-specs"
+url: "https://gd-yien.com/resources/"
+identifiers:
+  - type: url
+    value: "https://gd-yien.com/resources/"
+    description: "Official 5-Language Engineering & Procurement Resource Center (15 Audited PDFs, 80 Pages)"
+  - type: url
+    value: "https://boyert1124.github.io/yien-artificial-stone-basin-specs/"
+    description: "Interactive Open Architectural Specification Portal (GitHub Pages Mirror)"
+  - type: url
+    value: "https://gd-yien.com/embed-tools/"
+    description: "Free Embeddable Architectural Vanity-Fit & Container Packing Calculators"
+  - type: other
+    value: "USCC:91445103MAC0MWWBXU"
+    description: "China Unified Social Credit Code (Verified Chaozhou Legal Factory Entity)"
+keywords:
+  - artificial-stone-wash-basin
+  - countertop-vessel-basin
+  - csi-masterformat-22-41-16
+  - architectural-specification
+  - tender-boq-clauses
+  - nbs-specification
+  - dach-leistungsverzeichnis
+  - french-cctp
+  - hospitality-ffe
+  - hotel-housekeeping-sop
+  - ergonomic-vanity-height
+  - export-container-packing
+  - chaozhou-sanitary-ware
+preferred-citation:
+  type: data
+  title: >-
+    YIEN Open Architectural Specification Dataset & 5-Language Engineering
+    Resource Center (SSOT v2.0.1 / V2.2)
+  authors:
+    - name: "Chaozhou Yien Sanitary Ware Technology Co., Ltd."
+      alias: "YIEN Sanitary Ware"
+      city: "Chaozhou"
+      region: "Guangdong"
+      country: "CN"
+      email: "asd@gdyien.cn"
+      website: "https://gd-yien.com/"
+  year: 2026
+  month: 12
+  version: "2.0.1"
+  url: "https://gd-yien.com/resources/"
+  publisher:
+    name: "Chaozhou Yien Sanitary Ware Technology Co., Ltd."
+    city: "Chaozhou"
+    region: "Guangdong"
+    country: "CN"
+    website: "https://gd-yien.com/"
+  notes: >-
+    Dual-licensed: CC-BY-4.0 for architectural specification tables, BOQ clauses,
+    and technical documentation; MIT for static portal code snippets. Unified
+    Social Credit Code (USCC): 91445103MAC0MWWBXU.
