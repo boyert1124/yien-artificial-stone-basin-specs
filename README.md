@@ -103,3 +103,14 @@ Public B2B technical specification reference maintained by **Chaozhou Yien Sanit
 - **2026–2027 6-Page Price-Free PDF Catalogs**:
   - [English V2 PDF](https://gd-yien.com/wp-content/uploads/2026/12/YIEN-2026-2027-Cast-Artificial-Stone-Basin-Catalog-EN-V2.pdf) · [Arabic RTL V2 PDF](https://gd-yien.com/wp-content/uploads/2026/12/YIEN-2026-2027-Cast-Artificial-Stone-Basin-Catalog-AR-V2.pdf) · [DE PDF](https://gd-yien.com/wp-content/uploads/2026/12/YIEN-2026-2027-Kunststein-Aufsatzwaschbecken-Katalog-DE-V2.pdf) · [FR PDF](https://gd-yien.com/wp-content/uploads/2026/12/YIEN-2026-2027-Vasques-Pierre-Artificielle-Catalogue-FR-V2.pdf) · [ES PDF](https://gd-yien.com/wp-content/uploads/2026/12/YIEN-2026-2027-Lavabos-Piedra-Artificial-Catalogo-ES-V2.pdf)
 - **Carton Measurement Honesty Note**: Only 4 moulds (`ST002`, `ST005`, `ST008`, `ST017`) have factory-measured export cartons; the remaining 20 moulds use `+6 cm EPE` reference estimates pending physical measurement.
+
+
+## Wave-26 Live 5-Language Engineering Resource Center & B2B Calculators (2026-12-25)
+
+- **5-Language Engineering & Procurement Resource Center (15 Audited PDFs, 80 Pages)**: [English (`/resources/`)](https://gd-yien.com/resources/) · [Arabic RTL (`/ar/resources/`)](https://gd-yien.com/ar/resources/) · [German (`/de/resources/`)](https://gd-yien.com/de/resources/) · [French (`/fr/resources/`)](https://gd-yien.com/fr/resources/) · [Spanish (`/es/resources/`)](https://gd-yien.com/es/resources/)
+  - Chaozhou Factory QC, Audit & Procurement Dossier (8 pp, 5 Languages)
+  - Architectural Tender Specification & BOQ Pack — CSI 22 41 16 / NBS / GCC BOQ / DACH LV / CCTP / Memoria (4 pp, 5 Languages)
+  - Countertop Basin Installation, Cutout & Hotel Housekeeping Manual (4 pp, 5 Languages)
+- **5-Language Mixed-Container Load Planner (20GP / 40HQ, 24 Moulds)**: [EN](https://gd-yien.com/container-planner/) · [AR](https://gd-yien.com/ar/container-planner/) · [DE](https://gd-yien.com/de/container-planner/) · [FR](https://gd-yien.com/fr/container-planner/) · [ES](https://gd-yien.com/es/container-planner/)
+- **5-Language Vanity-to-Basin Clearance & V2.2 Rim-Height SVG Calculator**: [EN](https://gd-yien.com/vanity-fit-calculator/) · [AR](https://gd-yien.com/ar/vanity-fit-calculator/) · [DE](https://gd-yien.com/de/vanity-fit-calculator/) · [FR](https://gd-yien.com/fr/vanity-fit-calculator/) · [ES](https://gd-yien.com/es/vanity-fit-calculator/)
+- **449 / 449 Live Artificial Stone SKUs**: 100% enriched with matching architectural bathroom scenes & macro stone-vein craft imagery (`https://gd-yien.com/product-category/artificial-stone-basins/`).
